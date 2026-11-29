@@ -3,7 +3,7 @@
  * - /assets/ (파일명에 해시가 붙은 JS·CSS): 캐시 우선
  * - 그 밖의 같은 출처 파일과 웹폰트: 캐시를 먼저 보여주고 뒤에서 갱신
  * 범위는 /showmethego3/ 아래로 한정되어 torajim.github.io의 다른 서비스에는 영향이 없다. */
-const VERSION = "v1";
+const VERSION = "v2";
 const PAGES = `pages-${VERSION}`;
 const ASSETS = `assets-${VERSION}`;
 const MISC = `misc-${VERSION}`;
@@ -24,14 +24,17 @@ self.addEventListener("activate", (event) => {
   );
 });
 
+// 페이지는 쿼리(?y=.. 공유 링크)를 뺀 경로별로 캐시한다. 앱(/showmethego3/)과 안내 페이지(birth/2012/ 등)가 따로 저장된다.
 async function networkFirst(request) {
   const cache = await caches.open(PAGES);
+  const url = new URL(request.url);
+  const key = url.origin + url.pathname;
   try {
     const res = await fetch(request);
-    if (res.ok) cache.put(SCOPE.pathname, res.clone());
+    if (res.ok) cache.put(key, res.clone());
     return res;
   } catch {
-    return (await cache.match(SCOPE.pathname)) || Response.error();
+    return (await cache.match(key)) || (await cache.match(SCOPE.pathname)) || Response.error();
   }
 }
 
