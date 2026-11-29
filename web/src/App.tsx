@@ -27,6 +27,16 @@ import { countdown, exactDate, formatDate, stopDate, type Countdown } from "./pl
 import { SchoolsSection } from "./Schools";
 import { StatsTab } from "./Stats";
 import { GuideTab } from "./Guide";
+import {
+  SITE_SHARE_TEXT,
+  parseSharedProfile,
+  profileShareText,
+  profileShareUrl,
+  shareLink,
+  siteUrl,
+  type ShareResult,
+} from "./share";
+import { useInstall } from "./install";
 
 type Tab = "route" | "fork" | "stats" | "guide" | "news" | "school";
 const TABS: [Tab, string][] = [
@@ -61,13 +71,16 @@ function today(): YearMonth {
 
 export default function App() {
   const [saved, setSaved] = useState<Profile | null>(loadProfile);
+  // 공유 링크(?y=..)로 들어오면 그 아이의 노선도를 보여주되, 기기에 저장된 내 정보는 건드리지 않는다.
+  const [shared, setShared] = useState<Profile | null>(() => parseSharedProfile(window.location.search));
+  const [toast, setToast] = useState<string | null>(null);
   const [tab, setTab] = useState<Tab>(tabFromHash);
   const [onboarding, setOnboarding] = useState(false);
   const [sheet, setSheet] = useState<SheetContent | null>(null);
   const now = useMemo(today, []);
   const todayDate = useMemo(() => new Date(), []);
-  const profile = saved ?? EXAMPLE;
-  const isExample = saved === null;
+  const profile = shared ?? saved ?? EXAMPLE;
+  const isExample = shared === null && saved === null;
   // 지난 방문 시각은 처음 렌더할 때 한 번만 읽고, 이번 방문 시각으로 바꿔 둔다.
   const [lastVisit] = useState<string | null>(() => readJson<string | null>(KEYS.lastVisit, null));
   useEffect(() => writeJson(KEYS.lastVisit, new Date().toISOString()), []);
@@ -84,6 +97,31 @@ export default function App() {
     return () => document.removeEventListener("keydown", onKey);
   }, []);
 
+  useEffect(() => {
+    if (!toast) return;
+    const t = window.setTimeout(() => setToast(null), 2400);
+    return () => window.clearTimeout(t);
+  }, [toast]);
+
+  const leaveShared = () => {
+    window.history.replaceState(null, "", window.location.pathname + window.location.hash);
+    setShared(null);
+  };
+
+  const share = async (withProfile: boolean) => {
+    setSheet(null);
+    const base = siteUrl(window.location);
+    const res: ShareResult = withProfile
+      ? await shareLink("입시노선도", profileShareText(profile, now), profileShareUrl(base, profile))
+      : await shareLink("입시노선도", SITE_SHARE_TEXT, base);
+    if (res === "copied") setToast("링크를 복사했어요. 카카오톡이나 문자에 붙여 넣어 보내세요.");
+    if (res === "failed") setToast("공유하지 못했어요. 주소창의 링크를 직접 복사해 주세요.");
+  };
+  const openShare = () =>
+    isExample
+      ? void share(false)
+      : setSheet({ title: "공유하기", body: <ShareOptions p={profile} onShare={share} /> });
+
   const goTab = (t: Tab) => {
     window.location.hash = t === "route" ? "" : t;
     setTab(t);
@@ -97,6 +135,7 @@ export default function App() {
         now={now}
         onCancel={() => setOnboarding(false)}
         onDone={(p) => {
+          leaveShared();
           saveProfile(p);
           setSaved(p);
           setOnboarding(false);
@@ -122,10 +161,24 @@ export default function App() {
             </button>
           )}
           <button className="chip-btn" onClick={() => setOnboarding(true)}>
-            {isExample ? "우리 아이로 보기" : "정보 바꾸기"}
+            {isExample || shared ? "우리 아이로 보기" : "정보 바꾸기"}
           </button>
         </header>
-        {(tab === "route" || tab === "fork") && <Hero p={profile} now={now} today={todayDate} example={isExample} />}
+        {shared && (
+          <SharedBanner
+            onSave={() => {
+              saveProfile(shared);
+              setSaved(shared);
+              leaveShared();
+              setToast("이 정보로 저장했어요. 다음에 열어도 그대로 보여요.");
+            }}
+            onLeave={leaveShared}
+            hasOwn={saved !== null}
+          />
+        )}
+        {(tab === "route" || tab === "fork") && (
+          <Hero p={profile} now={now} today={todayDate} example={isExample} onShare={openShare} />
+        )}
         {tab === "route" && (
           <>
             <ThisMonth p={profile} now={now} today={todayDate} />
@@ -147,8 +200,9 @@ export default function App() {
         {tab === "school" && (
           <SchoolsSection p={profile} now={now} openSheet={setSheet} />
         )}
+        {tab === "route" && <InstallCard onIos={() => setSheet({ title: "홈 화면에 추가하기", body: <IosInstallSteps /> })} />}
         <Notice />
-        {!isExample && (
+        {saved !== null && !shared && (
           <button
             className="reset"
             onClick={() => {
@@ -171,19 +225,44 @@ export default function App() {
         </nav>
       </div>
       {sheet && <Sheet {...sheet} onClose={() => setSheet(null)} />}
+      {toast && (
+        <div className="toast" role="status">
+          {toast}
+        </div>
+      )}
     </>
   );
 }
 
-function Hero({ p, now, today, example }: { p: Profile; now: YearMonth; today: Date; example: boolean }) {
+function Hero({
+  p,
+  now,
+  today,
+  example,
+  onShare,
+}: {
+  p: Profile;
+  now: YearMonth;
+  today: Date;
+  example: boolean;
+  onShare: () => void;
+}) {
   const Y = p.birthYear;
   const csat = countdown({ year: Y + 18, month: 11 }, exactDate("csat", Y + 18), now, today);
   return (
     <section className="hero">
-      {example && <span className="example-tag">예시 화면</span>}
-      <p className="eyebrow">
-        {Y}년 {p.birthMonth}월생 · {regionLabel(p)}
-      </p>
+      <div className="hero-top">
+        <span>
+          {example && <span className="example-tag">예시 화면</span>}
+          <p className="eyebrow">
+            {Y}년 {p.birthMonth}월생 · {regionLabel(p)}
+          </p>
+        </span>
+        <button className="share-btn" onClick={onShare} aria-label="공유하기">
+          <ShareIcon />
+          공유
+        </button>
+      </div>
       <h1>
         우리 아이는 지금
         <br />
@@ -612,3 +691,98 @@ function TabIcon({ id }: { id: Tab }) {
   );
 }
 
+
+function ShareIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" />
+    </svg>
+  );
+}
+
+function ShareOptions({ p, onShare }: { p: Profile; onShare: (withProfile: boolean) => void }) {
+  return (
+    <div className="share-options">
+      <button className="row" onClick={() => onShare(true)}>
+        <span className="ic">노선</span>
+        <span style={{ minWidth: 0 }}>
+          <b>우리 아이 노선도 보내기</b>
+          <small>
+            받는 사람도 {p.birthYear}년 {p.birthMonth}월생 · {regionLabel(p)} 화면을 바로 봐요. 링크에 생년월과 지역이 담겨요.
+          </small>
+        </span>
+        <span className="chev">›</span>
+      </button>
+      <button className="row" onClick={() => onShare(false)}>
+        <span className="ic">사이트</span>
+        <span style={{ minWidth: 0 }}>
+          <b>사이트만 알려주기</b>
+          <small>아이 정보 없이 첫 화면 링크만 보내요.</small>
+        </span>
+        <span className="chev">›</span>
+      </button>
+    </div>
+  );
+}
+
+function SharedBanner({ onSave, onLeave, hasOwn }: { onSave: () => void; onLeave: () => void; hasOwn: boolean }) {
+  return (
+    <section className="shared-banner">
+      <p>
+        <b>공유받은 노선도예요.</b> 우리 아이와 같다면 저장해 두고 다음에도 바로 보세요.
+      </p>
+      <div className="shared-actions">
+        <button className="chip-btn accent" onClick={onSave}>
+          이 정보로 저장
+        </button>
+        <button className="chip-btn" onClick={onLeave}>
+          {hasOwn ? "내 노선도로 돌아가기" : "닫기"}
+        </button>
+      </div>
+    </section>
+  );
+}
+
+function InstallCard({ onIos }: { onIos: () => void }) {
+  const { mode, install } = useInstall();
+  const [hidden, setHidden] = useState(() => readJson<boolean>(KEYS.installDismissed, false));
+  if (!mode || hidden) return null;
+  return (
+    <section className="install-card">
+      <img src={`${import.meta.env.BASE_URL}icon-192.png`} alt="" width={44} height={44} />
+      <span>
+        <b>홈 화면에 앱처럼 추가하기</b>
+        <small>D-day와 새 소식을 한 번에 열어 볼 수 있어요.</small>
+      </span>
+      <button className="chip-btn accent" onClick={() => (mode === "ios" ? onIos() : void install())}>
+        추가
+      </button>
+      <button
+        className="install-x"
+        aria-label="설치 안내 닫기"
+        onClick={() => {
+          writeJson(KEYS.installDismissed, true);
+          setHidden(true);
+        }}
+      >
+        ×
+      </button>
+    </section>
+  );
+}
+
+function IosInstallSteps() {
+  return (
+    <ol className="ios-steps">
+      <li>
+        사파리 아래쪽의 <b>공유 버튼</b>(네모에서 화살표가 나오는 모양)을 눌러요.
+      </li>
+      <li>
+        목록을 내려 <b>홈 화면에 추가</b>를 눌러요.
+      </li>
+      <li>
+        오른쪽 위 <b>추가</b>를 누르면 홈 화면에 입시노선도 아이콘이 생겨요.
+      </li>
+    </ol>
+  );
+}

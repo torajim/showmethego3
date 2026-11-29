@@ -57,6 +57,9 @@ npm run build    # web/dist
 
 - `src/engine.ts`: 생년월·지역 → 노선도 역, 세대 키워드, 남은 기간 계산 (순수 함수)
 - `src/App.tsx`: 노선도 / 갈림길 / 통계 / 제도 / 뉴스 / 학교 탭, 3단계 입력, 근거 바텀시트
+- `src/share.ts`: 공유 링크(`?y=2012&m=5&r=gyeonggi&d=용인`) 만들기·읽기. 아이 정보는 사용자가 '우리 아이 노선도 보내기'를 고를 때만 링크에 담긴다.
+- `src/install.ts`, `public/sw.js`, `public/manifest.webmanifest`: 홈 화면 설치(PWA)와 오프라인 캐시. 서비스 워커 범위는 `/showmethego3/`로 한정.
+- `public/og.png`: 카카오톡·SNS 링크 미리보기 이미지(1200×630). `sitemap.xml`은 빌드 때 자동 생성.
 - `data/*.json`을 빌드 시점에 그대로 가져다 씁니다.
 
 ### 배포

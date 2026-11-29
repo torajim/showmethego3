@@ -24,4 +24,5 @@ export const KEYS = {
   compare: "showmethego3.compare",
   lastVisit: "showmethego3.lastVisit",
   schoolArea: "showmethego3.schoolArea",
+  installDismissed: "showmethego3.installDismissed",
 } as const;
