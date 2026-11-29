@@ -1,0 +1,24 @@
+{
+  "name": "입시노선도 · 우리 아이 중학교부터 대입까지",
+  "short_name": "입시노선도",
+  "description": "아이 생년월과 사는 지역만 넣으면 중학교 배정부터 대입까지 우리 아이 입시 노선도를 보여줘요.",
+  "lang": "ko",
+  "id": "/showmethego3/",
+  "start_url": "/showmethego3/",
+  "scope": "/showmethego3/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F4F6",
+  "theme_color": "#F2F4F6",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "갈림길", "url": "/showmethego3/#fork" },
+    { "name": "입시 뉴스", "url": "/showmethego3/#news" },
+    { "name": "우리 동네 학교", "url": "/showmethego3/#school" }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /showmethego3/
+
+Sitemap: https://torajim.github.io/showmethego3/sitemap.xml
