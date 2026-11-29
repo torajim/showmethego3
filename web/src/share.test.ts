@@ -39,3 +39,13 @@ describe("공유 링크", () => {
     expect(text).toContain("2031학년도");
   });
 });
+
+describe("검색 페이지에서 넘어온 출생연도", () => {
+  it("범위 안의 연도만 받는다", async () => {
+    const { parseStartYear } = await import("./share");
+    expect(parseStartYear("?start=2012")).toBe(2012);
+    expect(parseStartYear("?start=2030")).toBeNull();
+    expect(parseStartYear("?start=abc")).toBeNull();
+    expect(parseStartYear("")).toBeNull();
+  });
+});

@@ -28,6 +28,13 @@ export function parseSharedProfile(search: string): Profile | null {
   return null;
 }
 
+/** ?start=2012 처럼 출생연도만 넘어온 경우(검색 유입 페이지의 버튼). */
+export function parseStartYear(search: string): number | null {
+  const y = Number(new URLSearchParams(search).get("start"));
+  const { birthYearFrom, birthYearTo } = meta.coverage;
+  return Number.isInteger(y) && y >= birthYearFrom && y <= birthYearTo ? y : null;
+}
+
 /** 배포 경로 기준 사이트 주소(쿼리·해시 없음). */
 export function siteUrl(loc: { origin: string; pathname: string }): string {
   return loc.origin + loc.pathname;

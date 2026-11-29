@@ -30,6 +30,7 @@ import { GuideTab } from "./Guide";
 import {
   SITE_SHARE_TEXT,
   parseSharedProfile,
+  parseStartYear,
   profileShareText,
   profileShareUrl,
   shareLink,
@@ -75,7 +76,9 @@ export default function App() {
   const [shared, setShared] = useState<Profile | null>(() => parseSharedProfile(window.location.search));
   const [toast, setToast] = useState<string | null>(null);
   const [tab, setTab] = useState<Tab>(tabFromHash);
-  const [onboarding, setOnboarding] = useState(false);
+  // 검색 유입 페이지의 '우리 아이로 보기'(?start=2012)는 출생연도를 채운 채 온보딩을 연다.
+  const [startYear, setStartYear] = useState<number | null>(() => parseStartYear(window.location.search));
+  const [onboarding, setOnboarding] = useState(startYear !== null);
   const [sheet, setSheet] = useState<SheetContent | null>(null);
   const now = useMemo(today, []);
   const todayDate = useMemo(() => new Date(), []);
@@ -132,10 +135,18 @@ export default function App() {
     return (
       <Onboarding
         initial={saved}
+        startYear={startYear}
         now={now}
-        onCancel={() => setOnboarding(false)}
+        onCancel={() => {
+          if (startYear !== null) {
+            leaveShared();
+            setStartYear(null);
+          }
+          setOnboarding(false);
+        }}
         onDone={(p) => {
           leaveShared();
+          setStartYear(null);
           saveProfile(p);
           setSaved(p);
           setOnboarding(false);
@@ -202,6 +213,7 @@ export default function App() {
         )}
         {tab === "route" && <InstallCard onIos={() => setSheet({ title: "홈 화면에 추가하기", body: <IosInstallSteps /> })} />}
         <Notice />
+        <SeoLinks />
         {saved !== null && !shared && (
           <button
             className="reset"
@@ -542,17 +554,19 @@ function stopSheet(s: Stop, toFork: () => void): SheetContent {
 
 function Onboarding({
   initial,
+  startYear,
   now,
   onCancel,
   onDone,
 }: {
   initial: Profile | null;
+  startYear: number | null;
   now: YearMonth;
   onCancel: () => void;
   onDone: (p: Profile) => void;
 }) {
-  const [step, setStep] = useState(1);
-  const [y, setY] = useState<number | null>(initial?.birthYear ?? null);
+  const [step, setStep] = useState(startYear !== null ? 2 : 1);
+  const [y, setY] = useState<number | null>(startYear ?? initial?.birthYear ?? null);
   const [m, setM] = useState<number | null>(initial?.birthMonth ?? null);
   const [region, setRegion] = useState<Region | null>(initial?.region ?? null);
   const [district, setDistrict] = useState<string | null>(initial?.district ?? null);
@@ -784,5 +798,29 @@ function IosInstallSteps() {
         오른쪽 위 <b>추가</b>를 누르면 홈 화면에 입시노선도 아이콘이 생겨요.
       </li>
     </ol>
+  );
+}
+
+/** 출생연도별·제도 안내 정적 페이지로 가는 링크(검색엔진이 따라갈 수 있도록 일반 링크로 둔다). */
+function SeoLinks() {
+  const base = import.meta.env.BASE_URL;
+  const years: number[] = [];
+  for (let y = meta.coverage.birthYearFrom; y <= meta.coverage.birthYearTo; y++) years.push(y);
+  return (
+    <nav className="seo-links" aria-label="출생연도별 입시 안내">
+      <b>출생연도별 입시 안내</b>
+      <span>
+        {years.map((y) => (
+          <a key={y} href={`${base}birth/${y}/`}>
+            {y}년생
+          </a>
+        ))}
+      </span>
+      <span>
+        <a href={`${base}terms/`}>입시 용어 사전</a>
+        <a href={`${base}faq/`}>자주 묻는 질문</a>
+        <a href={`${base}guide/`}>전체 안내</a>
+      </span>
+    </nav>
   );
 }

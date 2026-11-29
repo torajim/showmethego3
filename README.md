@@ -59,6 +59,7 @@ npm run build    # web/dist
 - `src/App.tsx`: 노선도 / 갈림길 / 통계 / 제도 / 뉴스 / 학교 탭, 3단계 입력, 근거 바텀시트
 - `src/share.ts`: 공유 링크(`?y=2012&m=5&r=gyeonggi&d=용인`) 만들기·읽기. 아이 정보는 사용자가 '우리 아이 노선도 보내기'를 고를 때만 링크에 담긴다.
 - `src/install.ts`, `public/sw.js`, `public/manifest.webmanifest`: 홈 화면 설치(PWA)와 오프라인 캐시. 서비스 워커 범위는 `/showmethego3/`로 한정.
+- `src/seo/pages.ts`: 검색 유입용 정적 페이지(`guide/`, `birth/2008~2020/`, `reform/<id>/`, `terms/`, `faq/`)와 `sitemap.xml`을 빌드 때 `data/*.json`으로 생성. 스타일은 `public/seo.css`. 페이지의 '우리 아이로 보기'는 `?start=연도`로 앱 온보딩을 연다.
 - `public/og.png`: 카카오톡·SNS 링크 미리보기 이미지(1200×630). `sitemap.xml`은 빌드 때 자동 생성.
 - `data/*.json`을 빌드 시점에 그대로 가져다 씁니다.
 
