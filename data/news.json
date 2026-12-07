@@ -1,7 +1,96 @@
 {
-  "updatedAt": "2026-12-06T11:01+09:00",
+  "updatedAt": "2026-12-07T11:13+09:00",
   "source": "Google 뉴스 RSS 검색 결과(제목·언론사·링크만 저장)",
   "items": [
+    {
+      "id": "12aec809a25b",
+      "title": "세종 고교 교사, 대입 서류 직접 평가",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xblpkdHdkcTVfYnhON3NUVEZuVmNPSWhPbVlkT1hhdFV5QWQtMnNhd2ZVVVl2ODRiTHg3OFE2QlI4MWdBYWU4QkVTenE5aXA1ei1YS21GdjN6ZTNRRnR6RkFYTi1EaXFvTVVka1R5OXBlQQ?oc=5",
+      "publisher": "투데이충남",
+      "publisherUrl": "https://www.todaychungnam.net",
+      "official": false,
+      "publishedAt": "2026-12-07T09:28+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "other"
+      ],
+      "places": []
+    },
+    {
+      "id": "e887d988cf4a",
+      "title": "[고교학점제] 내신 3.3등급도, 진로 세 번 바꾼 학생도 합격했다... 11개 대학 가이드북이 밝힌 '탐구역량'의 실체",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GdWNyZkw5Ylh0c0t0aE9lQzJrU3NWTkJUR3Y4QXdPMjNQSnpOUVRmSFZjb3RrdG5lTEN4eUp6VFBEbkpNRFJuOERQakl2WGJ2MzJWYlhfYlgwd3JONjZFVmVsTWVEQQ?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-07T00:21+09:00",
+      "tags": [
+        "내신",
+        "고교학점제"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "79a6a4bca95d",
+      "title": "[2027 정시] 수능 성적증명서 7일 오후 1시부터 4일간 발급 중단... 성적통지표 사이트와 헷갈리면 낭패",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KNlNVOEd1akdTOEFIOEdfdmdSRm5hTHNQZ2JGaXlGdWhpRjZ1Q1Zpa1F4R2swOWNJOXBPbzdBSndFSnRod1BxS2Q0ellreU5FQ3NhR0MwQWFGVjFXcDdUTzhxaVd4UQ?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-06T18:40+09:00",
+      "tags": [
+        "수능",
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "9b6b5a870eb7",
+      "title": "[고교학점제] 성균관대·한양대·시립대 학종 합격생 6인의 세특 공식 … '정책 제안'만으로는 부족하다",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EQjZ4eWVzNjNScnhtUko5dE5wSk9Yb2FHb2JNNHRfNW5hNDdVbDYxZWNyNkVXa2x2VU9feGpMcGVNZHQ0U25ERFRXZXpYWTA4ZVNYVDBtVkFYeGg5TVBaSEE3cFBVdw?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-06T16:48+09:00",
+      "tags": [
+        "고교학점제"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "aabb08f7bf32",
+      "title": "[2028 대입] 영어 비중 20%가 25%보다 감점 2배? 2028 수시·정시 '영어 변수' 해부",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIR245QjJTdzFUbnRDZld2VnZhVDJkaXdHZkFvQXhoTDZKR2FCY0p3TGNmb2x3eFR5SzBrbkVpeExfZHlGampENnpXSWhHeEtPS21tOXFtdG1Lc2p4S0tybTVuMTM2QQ?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-06T12:04+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
     {
       "id": "d3fb756c923b",
       "title": "과목 바꾸고, N수 하고, 원서는 낮춰 쓰고…‘AI 부정행위’에 가려진 혼란의 수능",
@@ -10,6 +99,41 @@
       "publisherUrl": "https://weekly.chosun.com",
       "official": false,
       "publishedAt": "2026-12-06T07:00+09:00",
+      "tags": [
+        "수능",
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "a0e9f1919ea4",
+      "title": "[한국화제] \"AI로 내신성적 1등급\"? '내신냥이' 인증글에 경찰 수사 착수",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sYkZxY0hOeVU5M1lDOE9vY190WGNZbFA2TDhwdktLV19CeFZiMW5rZjZuaDJUd2xrTlZuYnk0VmdfWlpLQlhEWHp2dmdwM21XSnZNT2tyNUxCQQ?oc=5",
+      "publisher": "Radio Seoul",
+      "publisherUrl": "https://www.radioseoul1650.com",
+      "official": false,
+      "publishedAt": "2026-12-06T04:08+09:00",
+      "tags": [
+        "내신"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "6d1e27a4315d",
+      "title": "[2028 대입] 중앙대, 통합과학 2등급이 1등급으로? 대학마다 확 달라진 수능 계산법",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1WVBKQzZ5SmlOQ0xqTVY1OU5MSEFrR0hLTGlJd0VTQkEwMVhXTWhTNV90N3BvZ3ZmUkJWdXNoczRrUVJxM3BEOG41ZU5uWnBVcFZndGJVamJWRTdQbjVkeGRHUV9JUQ?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-05T19:23+09:00",
       "tags": [
         "수능",
         "대입"
@@ -108,23 +232,6 @@
       "places": []
     },
     {
-      "id": "4f92b423c590",
-      "title": "초소형 카메라로 고교 내신 ‘AI 커닝’ 인증… 경찰, 작성자 추적",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFRWWXJNT2xGazgtbVE0cWVkbmhFZ1lzd0xmOHlnbUFKZlBzQVZOT0FYdTlRMkxnWWJ2ek1DQmFEZC15Y1JSeUhobUVSYVBWa1VTMDV3LXVOUDl5SmVxaWRxbnhWMnpqUVFDZ2l4ZEN5ZjF3aElMQkNjVDRxeXBlZjJqRWt2ZnQ5MkHSAZ4BQVVfeXFMT1hNQzlaTE1zMy1TMUttVElMVFkwU1FRS1N6Z1dlQWs5NXo0ZXNVUndDamFHY2VCYU5Vc3J0R3hYMUVYTnBCV3B4UU9ZT0dIS1dMbkxUejZLeENYZm5YdHRCcDdkdkpteEtmd1pNcTNudWp6Yzg3SGlPQzhKeEJBOWEzLVFJREd4Qnl1NzhFSkNmTFhWaE9Ca1lDMklJYWc?oc=5",
-      "publisher": "Chosunbiz",
-      "publisherUrl": "https://biz.chosun.com",
-      "official": false,
-      "publishedAt": "2026-12-05T10:54+09:00",
-      "tags": [
-        "내신"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
       "id": "a52f4924e1ee",
       "title": "내신까지 위협하는 부정행위…평가 혁신이 해법될까",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80MlBfTTJ1X0RPLUtHN2lIbnFIVUNLUGY1UGhPbVN4OHN0cUUtX2ZhRHNmR21wSVZEQWVWUGFLVDk1TFFhR180T3FaUjdOWkNka2dMZWhqbXJ6dFdBdWsxR3pTZHZyb1pRaXVMUmJlU3RfaEE?oc=5",
@@ -176,6 +283,42 @@
       "places": []
     },
     {
+      "id": "65a9b0317482",
+      "title": "2027 대학수학능력시험 주의사항 안내",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNld1ZVdZOUpocXhfcDBFMXAyZEUtVWtOZF9KbEY1UzZ5ckxwOGJjTmZmSjBrR3VVN3FHYloxaEVEclhwZnlOeVF2QVdHa3kyS1RROFAzc3FxSnpXQmR2UjJnSXFQVzVna2ZqcUJhelBoQ3hTS2VMSWk2QnJVOENYbzRR?oc=5",
+      "publisher": "대한민국 정책브리핑",
+      "publisherUrl": "https://www.korea.kr",
+      "official": true,
+      "publishedAt": "2026-12-04T20:02+09:00",
+      "tags": [
+        "수능"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "d86705bf34cb",
+      "title": "내신 등급 껑충 뛰면 부정행위 조사?…수능·내신 ‘성적 사후 검증’ 기준 따져보니",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHZUItNDlxX1Bxdk5kclc5UFhuR21kSFlBZGJRazlXNHgtdFF5NVlpWmJEVktFRUhSanhycG01bVppRU41aVRycFA3NW1aTFJwV09QR2JfWUItR01faFBpWW1IVkV4Zw?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-04T19:04+09:00",
+      "tags": [
+        "수능",
+        "내신"
+      ],
+      "stages": [
+        "university",
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
       "id": "9faaa4147d2c",
       "title": "국민권익위, 수능 부정행위 신고 포상금 건당 최소 1억 원 이상 최대 5억 원 지급",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50R0NZTGpfTkhXcngwYThIMnE3QkFKalp1YWtnenE0SjBVZXhEODEzamFuU0ZXak5wMmMyMlAzMWJfS1JwbWFabnJHTnh6S0FPTmxXTUpMNWJWQlBEajBqNjlwNkhvTkp3aUFIRk1XV2FTaTM3Nnc?oc=5",
@@ -210,6 +353,67 @@
       "places": []
     },
     {
+      "id": "630f38b7e90b",
+      "title": "[단독][2028대입] 내신5등급제 ‘1등급보다 높은 2등급’..대학별 교과전형 성취도/정성평가 ‘변수’",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IYjNiTTBxa1dzMlJUQXFqM21CR1NINjd2ejN2eUxwQ1hfRFlFOWZhZjB1RnVyb1J2Tk5rang5YkxiZDJldFEyY1JXNmlkSFRXZXI1bUFkNXV3SWU1VHJZSmFEN0hvTFlXNkNnXw?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-04T17:06+09:00",
+      "tags": [
+        "대입",
+        "내신"
+      ],
+      "stages": [
+        "university",
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "33d780c9f492",
+      "title": "[단독] ‘학생 수가 경쟁력’ 고교학점제 서울 고교 ‘규모 지도’.. 배재 1298명 ‘최다’ 진명여 한영 광문 상문 톱5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93WlVuWmNlOXdaUGNGU0Y4ZEV3bTZ5ampVQkpsd1QxQ0EwMS02b2JwZ1QzdFM4UG1GMmlxbFYxRGVuSWJoQnpETS1KR1RPOWVueFBQOGpGRnU3ZV9hZm14eGNmUjlTSW9HX29lSw?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-04T17:06+09:00",
+      "tags": [
+        "고교학점제"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [
+        "seoul"
+      ],
+      "places": [
+        "서울"
+      ]
+    },
+    {
+      "id": "815a14f9a038",
+      "title": "[단독][2027정시] 학생부 실질 영향력 얼마나 될까.. '서울대 지균/고대 교과우수 '학생부 약하면 불리'",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RUUdYaTE5Ym9RRmJVQ1dYQkJaMVAzdklkVjNENEZfemNicHBySURxYzlRT0dNYXhpNHpVQWlnMmVVc0FJQ1ZsNFdCdUFpcWRFWGRPekdDMHR4VklTdlotN3RPMi1YNm9kRUdNcg?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-04T17:06+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "seoul"
+      ],
+      "places": [
+        "서울"
+      ]
+    },
+    {
       "id": "2f2cd15b6fba",
       "title": "[알고보자] 'A 받고도 3등급' 성취도 A의 함정..A비율 일반고 2배 특목자사고 가야할까",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUDlpdHpvaVY3SDNoZmkwSklvNVlTaW1CdWRSVWJPNHdhVGt2X3NPWnB1WW9hV0dTMlBCcTJZVFhjUDVHTFktVXNUdFI1cEdiYWhJRlNIX1hxR3pCUDZ5aklEZEhTRlJMRUtCMQ?oc=5",
@@ -222,6 +426,23 @@
       ],
       "stages": [
         "middle"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "06e520134b58",
+      "title": "[단독] [2028대입] 학종 평가 틀 재설계 신호탄.. 정성평가 “학습과정 해석 중심 평가” 강조",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zVVF2X2U3QThyemhhY2w2Ni1yMVZ2UW5tN2l6cVQ4TFhYRXhGYWdtdUViUmJNeGpMU0ZkZjFMTi05ZnN6bklPZW9FZUdtRUU2MGZNUzVBYlRqSHpuWG1aMG1kVmhfajlNTzNQQw?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-04T17:06+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
       ],
       "regions": [],
       "places": []
@@ -250,6 +471,41 @@
       ]
     },
     {
+      "id": "ed29bd763470",
+      "title": "[2027수시특집] 숭실대 2026입결 정시 수능 백분위 평균 정보보호 92.38 ‘최고’.. 컴퓨터 정보통계·보험수리 전자공 기계공 톱5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqemlubjM1bGpFWkQxMTdFMWFmWVpnOUtHWmpYM1FxQ0U1aFNRcUdZZ1h3QmRDQUF2Z3djck5MUTYyWWtjNWFUNWVhLTUyMzBUR0N3dWg5NmwxamJWdEl6dFQ3VDNmUnhFcS1ZTA?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-04T17:06+09:00",
+      "tags": [
+        "수능",
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "8b990a054532",
+      "title": "[단독] 숭실대 2026입결.. 정시 백분위 평균 정보보호 92.38 ‘최고’ 컴퓨터학부 정보통계/보험수리 톱3",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HYlhsZ3lfTWR5T1FFR083UEtXcXVWUWUyWlhQUlk0MFd4ZFh2MmFkMzhoZFlBTl9wZjlIZFBaRFpVeWVsb1p0VHpOUzVpN2s5UDByX1VIQnBaZjRVanNNb3U1Ql9Kd0JuYm0yZg?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-04T17:06+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
       "id": "7ab3ad28419f",
       "title": "[새책] '합격을 완성하는 특목고 전국자사고 자기소개서와 면접 백과사전' - 전략적으로 준비하는 특목자사고 입시",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93S2RTQzFaYkVsNi13TjBWMUJqVmFOZnVibThqY09CWkdPOFQ5MGo3ZTFiR2pyblQtMTBYZUlKSk1CaENYaU5IMTk4RlRVNXFaRUV1WnNERzBTQlBUTHlaTXZhVXBGWjNGWXNKdA?oc=5",
@@ -262,6 +518,24 @@
       ],
       "stages": [
         "middle"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "523ae19d3ac1",
+      "title": "[단독][2027정시] ‘지방학생 의대문호’ 18개교 258명 ‘14명 확대’.. 지역의사제 합격선 ‘촉각’",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qb1huTVhHU0ppT3Etajg2UlFVNnZyS3psM01KUjV4S2xJWUFuTXozTmgzM1o0YXU5YWVXREd0X0JrYklJcXc1NE54VTZsUmtvY3dPMi14WjNGM3FWX0hHOXdwVDdrbC14NTUxYg?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-04T17:06+09:00",
+      "tags": [
+        "대입",
+        "의약학"
+      ],
+      "stages": [
+        "university"
       ],
       "regions": [],
       "places": []
@@ -285,6 +559,27 @@
       "places": []
     },
     {
+      "id": "713b16846d06",
+      "title": "[단독][2027수시] 수의대 10개교 351명(70.8%) ‘확대’.. 학종 전북대 지역인재2 ‘신설’ 경북대 지역인재 ‘폐지’",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11eHM1ZkdWeTlvZDd5UEpqYTM0emtxb3NSbUFZMGNBbDdVVHZkVU9Bc1A5TEZRLUZNV3RrZ2poQ3I5MFcwbjdyYmtpcENVZm1JNUd3aWRSZmhhaFFQZ3VzWVA0YTFqWHNJSGVGSw?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-04T17:06+09:00",
+      "tags": [
+        "대입",
+        "의약학",
+        "지역인재"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "other"
+      ],
+      "places": []
+    },
+    {
       "id": "40c8be8e35bc",
       "title": "[2027추천고교] ‘강력해진 부울경 의대 명문’ 거창대성고.. ‘의대 지역인재/ 지역의사’ 문호 확대",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PWFpBNU1XMU5nRU13M2Z0VWtZREtISGJXNEdhUnJrRUZrMlozVlcwOVRXdDdBdXlsanRBMVdYWXJfUVQ5ZkEzUnFrS0JXNGJQWlBpZndxUXNyUl9Ic084WjRCNzRtM2h1dUV3cg?oc=5",
@@ -295,6 +590,41 @@
       "tags": [
         "의약학",
         "지역인재"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "490f5b687fba",
+      "title": "[위고라] ‘고교 내신 5등급 상대평가’를 두고 격화되는 찬반논쟁",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EY0txNGNROXVKTmoyVUl2VThOekFTcll0ZXI5Z0JEdUU1V3Zmdnh2azRQVExBTWlHdGhaZTlZRmR3VGpwWGtaVTA3d2hZUVlsNDVMQw?oc=5",
+      "publisher": ":: 위즈경제 ::",
+      "publisherUrl": "https://wikyung.com",
+      "official": false,
+      "publishedAt": "2026-12-04T17:00+09:00",
+      "tags": [
+        "내신"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "d90d61ee4a4c",
+      "title": "[단독] [2028대입] ‘통사/통과' 하나만 해도 될까.. 상위15개대 수능최저 모두 OK, 정시는 4개교만",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KS18ycHFzYXBtZldlOHRUVE1JMUtLdDA5cWdKSXlwU0RIcXV3Z0luZ1ZFMHdheUxfd0liTWwxQlZxRGJ1Y1MzYkcwMnFuRFpfOGdMcVkxVllyNGVJOTN1dGFrU0dPbEliVWZCYg?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-04T16:50+09:00",
+      "tags": [
+        "수능",
+        "대입"
       ],
       "stages": [
         "university"
@@ -317,6 +647,24 @@
       "stages": [
         "university",
         "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "1e0d220914be",
+      "title": "[대입전략]2028 수능, 대학별 '탐구 반영'은 어떻게?",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SZ3ZwY3Y3MzVXeXZYbXAxRk1FT3ZSSWlUMTJHQkFxNlBxeW01eDRhMms1NVp2UXJOLVlYOU5hY2hNbXpUY2ZVZlVtSkZROW5oXzZXOTFlRHdYOFU?oc=5",
+      "publisher": "생글생글",
+      "publisherUrl": "https://sgsg.hankyung.com",
+      "official": false,
+      "publishedAt": "2026-12-04T15:19+09:00",
+      "tags": [
+        "수능",
+        "대입"
+      ],
+      "stages": [
+        "university"
       ],
       "regions": [],
       "places": []
@@ -358,6 +706,23 @@
       "places": [
         "서울"
       ]
+    },
+    {
+      "id": "6f424ecfb17b",
+      "title": "국립경국대 의대 설립… 지역병원 협력 강화",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pQkdpTHcxRDYzUXI0eEh0NXlpUUhORmx1T0JNREV1OVFpYk42VmdONmJzVG9LSWNtVGNnUGFtQlJqSjVNaFZhZUNnVDhKUVZCOGtfcGtQT3BqY2RuT1FiVVVQV0ZVck00VkdR0gFvQVVfeXFMUDBTWlYxTzI1ZmxwUGUyOWRraFRfTk80NFNyS085bkdTMjVWdmphdVJ5bVlTUkdubmlBU2pSYWNpTTI0OF9IQ0VSWVZ6V09VTmgzSHU4Nl9QZXp4QlJiUW94ZGkxODktLU5kQ1oxbkVF?oc=5",
+      "publisher": "핫콘뉴스",
+      "publisherUrl": "https://www.hcnnews.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-04T10:06+09:00",
+      "tags": [
+        "의약학"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
     },
     {
       "id": "00c4bbc23993",
@@ -415,6 +780,48 @@
       "places": []
     },
     {
+      "id": "b1ee1975f4d9",
+      "title": "대입 앞둔 고3 학교폭력 행정심판 신속 처리…서울시교육청, 학생부 마감 전 21건 재결",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wd19sTEppa3NQczhfS092czFTUkZfOGEwWDZsTktCblExSU5MRHdrMEE3R0lTMXk4QzVMNklWYWQ4UVo5QTNIRkZxNEpZM0V1aVh4N2tMMGFHUlhCUEHSAVZBVV95cUxPWW5VMFlmYlI2UkVmZlNRZU9YQlVTZGJyMVR4NDBYZ3ZaNVZIMjVQNmxOS3JrRDdOX2VzcURyU1ZSODhyNzNVaGxGbnlGN1U3OEhHWktQZw?oc=5",
+      "publisher": "피앤피뉴스",
+      "publisherUrl": "https://www.gosiweek.com",
+      "official": false,
+      "publishedAt": "2026-12-04T08:16+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "seoul"
+      ],
+      "places": [
+        "서울"
+      ]
+    },
+    {
+      "id": "478934e87beb",
+      "title": "의왕시, 수험생 대상 '2027학년도 대입 정시 합격전략 설명회' 개최",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWmxydUxFaWJpYlpscnVCTUVQZ0hWVzdTNVpnVFFUZWxQVFZ3WXNXbVFzSTFteXF2bVdhQk1OekRQMk11Rm01cGw5UnNING9tRExtX1Vtanpfc000Zzlhb3FlWTg?oc=5",
+      "publisher": "매일일보",
+      "publisherUrl": "https://www.m-i.kr",
+      "official": false,
+      "publishedAt": "2026-12-04T07:19+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "gyeonggi"
+      ],
+      "places": [
+        "의왕"
+      ]
+    },
+    {
       "id": "50d39edc1bf9",
       "title": "내신까지 위협하는 부정행위…'평가 혁신'이 해법될까[AI 커닝의 습격③]",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yZG83V09kZXlZalpQdjNzVGxfMDJBclhTVmIzT0p2ZGVONVZyTHYtSFM2X0lwTThBd3BtSktVanBsUmZjam9TRzJKeG10QUtOVVZ1eVVjU2p0bXAtemZYYm9sLXI4VjBQTnk1OThYcE5oN24zcHdzRNIBeEFVX3lxTE4yZG83V09kZXlZalpQdjNzVGxfMDJBclhTVmIzT0p2ZGVONVZyTHYtSFM2X0lwTThBd3BtSktVanBsUmZjam9TRzJKeG10QUtOVVZ1eVVjU2p0bXAtemZYYm9sLXI4VjBQTnk1OThYcE5oN24zcHdzRA?oc=5",
@@ -451,237 +858,6 @@
       "places": []
     },
     {
-      "id": "015e2f3c95df",
-      "title": "경쟁률 파악 위한 가짜 대입 원서접수 신고하세요··· 교육부, '대입 허위 원서접수 신고센터' 운영 : 네이버 블로그",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWkdudUhQd293WVlsaDRWSmtQVXdFUTdxSnRsb1B0MmluLVl6ZUhYTFVTTGVaU09NcG4yRkxhQjV4V3o0Q2pzU0xRYmQwSGZsZzRTcVRkdG9pUG9oRklVT1ZhSWtzdjN6dWNHd2JUWmwyQXVfU0JVZHctQ2FEUHRSUFU3N2lKa0FOaFhMV3pR?oc=5",
-      "publisher": "Naver Blog",
-      "publisherUrl": "https://blog.naver.com",
-      "official": false,
-      "publishedAt": "2026-12-04T02:00+09:00",
-      "tags": [
-        "대입"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "11abe0455e29",
-      "title": "경북 국립의대 2030년 개교 추진…500병상 이상 대학병원 조성",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3SElDVWlxOFlNQlcyZlRfWnhoN2Y3aVRNdWpWU0dFMkIxSmV1TU5IZG0xQm8yR3pZWlNFT2YxamFpNUpWa1lhTi1NdEh2UGwtX3p6amFseWE3NlhfZnBVWi0yWGc?oc=5",
-      "publisher": "OMATE 시니어",
-      "publisherUrl": "https://www.omate.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T23:42+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "1a03c36d1413",
-      "title": "경북도, 경북 국립의대 2030년 개교 추진…500병상 이상 대학병원 조성",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oM1JkWWhPV05CbzlPRmdLeTlwVWotcWMzcUwzV0J2VVU0TEE4RHJlMl8tQlhXcFRoX2dmTnE3U3ZzR21Cck56dWUwa29JT1I0bU1weVdndzZLNnZJd1RoLVFWVVBsWkxrZ0lPVC1kUdIBckFVX3lxTE5MeVdGV3ZwSEZOWC0yM2JtcE5QUlZOS2otZWwzV1ZfcFBTNFlLWmRDLXEwbGhTTFdKNDNFWDZ6RUc3dXJseVh0RUpLenJTdWNkS191T1JodGtlQ3ZRd1N2enNhU3BPWUFHdXB3aldxQ1lmdw?oc=5",
-      "publisher": "대구매거진",
-      "publisherUrl": "https://www.dgmagazine.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T18:19+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "8a44def60a5c",
-      "title": "인천 제물포구, '2028 대입 전략 설명회' 개최…고교학점제·진학 설계 안내",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zTlFya3ZMSzkzUUlHLTQ3LVExdF9IWVd2eml3NXR1T05xVjJKMnlxVV9Ta2EzRXNtaS1hLTkyX3BEbElSbC1TSTl6ZmFBOXhHTUVnX21FbnRBSGR4R25OZ1RPaWN0VkJC?oc=5",
-      "publisher": "녹색경제신문",
-      "publisherUrl": "https://www.greened.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T17:41+09:00",
-      "tags": [
-        "대입",
-        "고교학점제"
-      ],
-      "stages": [
-        "university",
-        "high"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "b4bc00e50ece",
-      "title": "경북도, 국립경국대 의대·500병상 병원 신설 청사진 공개",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CUlhRYTE3WGtiVmdKVVU2ZlJhY0FsWTNDX2x5Ynh0alRFVUIwWTF6bmctY1FWQWFuMmlVNXM2UGVJd0RPcUxWYm9TYVZUNGM0S2FhbGVhNmphRnRieUhBazdFMA?oc=5",
-      "publisher": "쿠키뉴스",
-      "publisherUrl": "https://www.kukinews.com",
-      "official": false,
-      "publishedAt": "2026-12-03T17:20+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "cfd50610586c",
-      "title": "경북도, 국립경국대 의대 맞춰 500병상 이상 메디컬캠퍼스 조성 본격화",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vTHVuOXU1dGJLTHBoZ2VUbEVEVGVXMnMzY3E2YWVmTjVIQllyVFZ6aHNIOE1IcVZhcHV2WTBQMzgwSVF5SERMblJiMFJ6NjNJUjBNYU44RXgwcEYxX09UYTM0UmlGZ3ZTRlgtZkJWTGdnZjDSAXNBVV95cUxOb0x1bjl1NXRiS0xwaGdlVGxFRFRlVzJzM2NxNmFlZk41SEJZclRWemhzSDhNSHFWYXB1dlkwUDM4MElReUhETG5SYjBSejYzSVIwTWFOOEV4MHBGMV9PVGEzNFJpRmd2U0ZYLWZCVkxnZ2Yw?oc=5",
-      "publisher": "한국일보",
-      "publisherUrl": "https://www.hankookilbo.com",
-      "official": false,
-      "publishedAt": "2026-12-03T17:10+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "2ed007d7bb4a",
-      "title": "국립경국대 의대 신설 확정…경북 의료혁신 새 전기",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WUExRUmZUS2R6U0xDZ0FZd2NhdXJYbXlfWVlIYVVhV3EwWnFXejBNT3pFekpnQWNtUWowcWs2U1JiMzFqWDVKejVWbGM2ekswUGVxNE9sTnNXdTl4YmFtbGNOVXpKbVFr?oc=5",
-      "publisher": "예천연합뉴스",
-      "publisherUrl": "https://www.y-cnews.com",
-      "official": false,
-      "publishedAt": "2026-12-03T16:44+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "f6958c46c2dd",
-      "title": "이철우 경북도지사 \"국립의대로 경북의 새로운 100년 열겠다\"",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBMGtUU0R3NjFGeFI5V1p5UDFtMWhSaFpqRXBRU1I2U3VDNjFadUJvbGs3dXA2Wk9LWndCckI4M3J2QkV0WlltZ3MwN0VQVG9fY1lWVHVrM19ubmJ3ZGw2cWZB?oc=5",
-      "publisher": "매일신문",
-      "publisherUrl": "https://www.imaeil.com",
-      "official": false,
-      "publishedAt": "2026-12-03T15:37+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "11ad4e5b1563",
-      "title": "고성교육지원청, 고교학점제 필수 상식 설명회 진행",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XN3dVU2JZVmQ1cEJjWDExNDdYN3pZYXptMFJDVG0ya1V5SEVuQ1lxREUxYzl2V2sxZ1dzM1ZWaVVVYU5mYlhhbHMyZFN4d25ucTRoODdWb1ZrQ2pTWmhLZkd0d0hOSnFV?oc=5",
-      "publisher": "뉴스경남",
-      "publisherUrl": "https://www.newsgn.com",
-      "official": false,
-      "publishedAt": "2026-12-03T15:02+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "318facc2a01e",
-      "title": "국립경국대학교 의과대학, ‘생명의 씨앗, 경북의 미래를 열다’",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YbkpmWXJKbXYzYlN3RFNLZmZsNnRMTlhBYm1xM1JicThLSkhzYnNaSENRTGFOWGtZc0I5U2o1S0JQd0MwLTdXcEd2d3dhRE9NZWdoSQ?oc=5",
-      "publisher": "김천신문",
-      "publisherUrl": "http://m.kimcheon.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T14:44+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "a92d86777d2a",
-      "title": "“대구·서울 원정 진료 끝”… 국립경국대 의대 2030년 개교, 경북 의료·산업 지형 바꾼다",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94TF84NDRKeFhzRUx0MWxPU0ZSTGZBb2dVVXBKQW51RmRxUVkxQjVPMU94YjctY3dzMXJqZnRVcVFScU9kWnItdTQtQV9MbERaX09mQ2RRVV9JcVpVRkFId0NZcVVVSTViSkE?oc=5",
-      "publisher": "뷰티경제",
-      "publisherUrl": "https://www.thebk.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T14:08+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "seoul",
-        "other"
-      ],
-      "places": [
-        "서울"
-      ]
-    },
-    {
-      "id": "2a71d5e2948a",
-      "title": "수원교육지원청, 대학 손잡고 고교학점제 희소 과목 운영",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51LURyVTZJRUJLM0JSdkRld0paSFRFQm81Tzljanh5OFhBT2ZtWU1VYU80Z09UdTFva09BaHpzY0cySi1VQjB6amJTX2k0dWtmaDV6TVIyVDFmQlpBX191dkxOY1BDTHlrRGkwWFVmNFYtV1lVSXplY9IBeEFVX3lxTE51LURyVTZJRUJLM0JSdkRld0paSFRFQm81Tzljanh5OFhBT2ZtWU1VYU80Z09UdTFva09BaHpzY0cySi1VQjB6amJTX2k0dWtmaDV6TVIyVDFmQlpBX191dkxOY1BDTHlrRGkwWFVmNFYtV1lVSXplYw?oc=5",
-      "publisher": "뉴시스",
-      "publisherUrl": "https://mobile.newsis.com",
-      "official": false,
-      "publishedAt": "2026-12-03T13:54+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [
-        "gyeonggi"
-      ],
-      "places": [
-        "수원"
-      ]
-    },
-    {
       "id": "0bcb5e4785c5",
       "title": "[설명자료] 내년 6월 및 8월 수능 모의평가에 AI 인식 차단 워터마크 시험지를 시범 도입한다는 보도는 사실이 아닙니다",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xRzMwc1hGQzFrVWxUbjc2d1lMVy1NRG1XcXpEUVV2ZElDSERwODNtdEMzdXpHa2QxR3h4NU5OTHp5eUFUVzZvTjFnOE1oS2Y0LWhNUTEzUUpMN0dxSzhRQk5Dd3RmZkhIU1ZoWU9aOA?oc=5",
@@ -699,177 +875,6 @@
       "places": []
     },
     {
-      "id": "7a9c27748cc3",
-      "title": "[기획] 도민의 염원에서 경북의 미래로…국립의대, 지역의료 새 시대 연다",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRREFaX1pMTVZUc3B5c0VxalY0YmFJSnlIdkhXYXcyNkFta3hlckVZUHh5UVllSE1xNWY0UjVlSVlKaS1rWFRpa0dmVGY5OFlBU1ZUU1lyUzhkWlE?oc=5",
-      "publisher": "에너지경제신문",
-      "publisherUrl": "https://m.ekn.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T11:49+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "6859de7ee216",
-      "title": "교사는 과목 늘고 학생은 입시 계산…전 학년 적용 앞둔 고교학점제 현주소",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05Zlp3YU5DYlVVTXpTQklmTXptdW10UkhzLVlxc3JMcGZQWWZoOE5ud282N21zRElwOW5EV0dGUzlGbHRaU1pDeXBmTm9CTWVjRTNZOEZfQUFDVV9lR0pNQlhIUkxsQQ?oc=5",
-      "publisher": "일요신문",
-      "publisherUrl": "https://www.ilyo.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T11:21+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "d02577c86e98",
-      "title": "수원교육지원청, 지역 대학과 손잡고 고교학점제의 벽을 깨다",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTVZRcU9XSDBjQ2p3UWRFTTZ1MVhYUTRHeEw1ZVZjazhYc29QaFFyNlRXbnJvTGZUOV83V0FzdE5aelhuWGRncDdLOUlfWmt3Wk9NZGJPWVpJcGlxMHIw?oc=5",
-      "publisher": "누리일보",
-      "publisherUrl": "https://nuriilbo.com",
-      "official": false,
-      "publishedAt": "2026-12-03T11:11+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [
-        "gyeonggi"
-      ],
-      "places": [
-        "수원"
-      ]
-    },
-    {
-      "id": "dbb4d7814977",
-      "title": "[고교학점제] 고1 전원이 코딩 배우는 학교 vs 아예 없는 학교… 고교학점제 시대, ‘AI 과목 선택’이 가지는 의미는",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04VGNqSXUwcnFqZjdyYy1ZUHVmcHBHOXFJNV9pNFkzYW8ySjJqRERhb2xLYXh0aHZGR1pyZWlZRE5ISk8tcFJBRDNIYnhvUWJPRXpWdTNzbUYxYXJxWVpMdFB6X0JkZw?oc=5",
-      "publisher": "교육을 비추다",
-      "publisherUrl": "https://www.kyobit.com",
-      "official": false,
-      "publishedAt": "2026-12-03T11:06+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "60ccf71c78a1",
-      "title": "경북 경국대 의대 2030년 개교 추진…2036년 의사 배출·500병상 병원 구축",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVTNhZXlqTjV4WnZZLXBRSnpabWJNQjdSekZMTmVWOElOVDY1VGotWFlSWENORUJsTkY2V1lXS1dxa181VEVjVTl4bmdCRnM2eEVxazhsWDUtbGVHcTNTdDVBX25RemtWZENDYWh2YkpXVENaakVvMmt3S2VmSy01NHhfaThCSEFYR1o0ZnNCSm01Rnd6NzZYczB0dGl2UdIBngFBVV95cUxOVTNhZXlqTjV4WnZZLXBRSnpabWJNQjdSekZMTmVWOElOVDY1VGotWFlSWENORUJsTkY2V1lXS1dxa181VEVjVTl4bmdCRnM2eEVxazhsWDUtbGVHcTNTdDVBX25RemtWZENDYWh2YkpXVENaakVvMmt3S2VmSy01NHhfaThCSEFYR1o0ZnNCSm01Rnd6NzZYczB0dGl2UQ?oc=5",
-      "publisher": "Chosunbiz",
-      "publisherUrl": "https://biz.chosun.com",
-      "official": false,
-      "publishedAt": "2026-12-03T10:31+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "b5dcc915d8c6",
-      "title": "국립경국대 의대에 500병상 이상 대학병원…경북 의료지형 바꾼다",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zTU9ld0Z2MDJhWGhtUk5KS0dHS0JvUzN4Zm1wcXNOM21Jc2p3TG1EOVpkOXZ4eXEyWDFwTkNsV1Y1b25ycDNlTHNTX3gyZkI3ZVhYaGN1N2NKWGPSAWBBVV95cUxPN1dTMFNudWpRUjNpdjEzV2pmNS1aOHNxdktaOU82cmMwZVk5R2tyRG85YTlCR3d4bm5TRXFkSXl6bl93MTlpUFppNzdkS1BMNmg3Q3hmcmR0UGxEUjJiT1c?oc=5",
-      "publisher": "연합뉴스",
-      "publisherUrl": "https://www.yna.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T10:02+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "24c65d16dea8",
-      "title": "경상북도, 2030년 국립경국대 의대 개교 추진… 500병상 규모 메디컬캠퍼스 조성",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PN01KVGlMX01ia0xqaThCLVNycG1mZ2xSUjhUdGVKVnZCNGhnYTQxdTdhNE8zVUNFdkNUU3ZrVFdFNWxnTlA3WFRGS21ieGpYMVNDREk3NkRjM0VObFUyd014bU5MQi10S3FpLUZCYVEzTzQ?oc=5",
-      "publisher": "청송군민신문",
-      "publisherUrl": "http://www.cheongsongnews.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T09:48+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "8aa8bcdba5ec",
-      "title": "목동씨사이트학원, 2028학년도 약술형 논술 개념반 1월 개강",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84aWM4ZVk2RzhVbW1laXo0MlFoZGJ3eEZ2WGxuYWtnNGZRMXNRaEdmb3AzRElTaGhhTW5FdlVwU2theWRHVVRRd2NnN1UwYmdaUE5qZUJRdWFHaGxFLXBiSk9IbDFrS0RCbjlJNGptMUJTUjFPWTVYRnE4S1M?oc=5",
-      "publisher": "비욘드포스트",
-      "publisherUrl": "https://www.beyondpost.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T09:24+09:00",
-      "tags": [
-        "대입"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "seoul"
-      ],
-      "places": [
-        "목동"
-      ]
-    },
-    {
-      "id": "6869b1caae2d",
-      "title": "[경북 브리핑 모음(12월 3일)] 경북 국립의대 2030년 개교 추진…정원 40명·500병상 대학병원 조성 ... 등",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QUkMxemo0R2RIczBQLXdpNDkydGFtWG9pUUlucTZvQm0xUnZVZ0JOU2J3MHJJeE5nMmhJSUpyWVdzWHJTSGVwU0Z0OVpxYmJUWGVoanIxMGtZdk1LWGoyalQ2YVhpS0tHZ1NaOW1XSDZUVkVv?oc=5",
-      "publisher": "대한경제",
-      "publisherUrl": "https://www.dnews.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-03T09:01+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
       "id": "5c30ebe374d1",
       "title": "내년 6월 및 8월 수능 모의평가에 AI 인식 차단 워터마크 시험지를 시범 도입한다는 보도는 사실",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaQTNqM18tV25wYXhMUW9KeEl6VEVPWjZYLTJLdFpaY3h4ZDVqbl84N21xTUIxQ0FfRmtMSHpYMUVWMl8xbTF3ajViUUh3U1hCTjJ4eTBuLU5ZZ1lVQVdPQlhMd1NCZldMS2N4aHBTUW5MNVNVSkE?oc=5",
@@ -879,6 +884,23 @@
       "publishedAt": "2026-12-02T14:19+09:00",
       "tags": [
         "수능"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "f4108045286c",
+      "title": "지역인재 9급 면접시험 응시자, 전원 금속탐지 보안 검색 실시",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sb2tIZHRuMW5MbHJLb2w2UUY0Mk44c25fZWl2dVpYa1hFUEhZWTRqUno4S2FuWS1IZmVyekxpOEp3OEotcl80Tm10SGpGNS1ycVlUTFo4YXlwOFU4VGtyZnR0Q3JNRE5I?oc=5",
+      "publisher": "대한민국 정책브리핑",
+      "publisherUrl": "https://www.korea.kr",
+      "official": true,
+      "publishedAt": "2026-12-02T14:01+09:00",
+      "tags": [
+        "지역인재"
       ],
       "stages": [
         "university"
@@ -1047,40 +1069,6 @@
       "publisherUrl": "https://www.korea.kr",
       "official": true,
       "publishedAt": "2026-11-18T17:00+09:00",
-      "tags": [
-        "수능"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "b9ef1d27df76",
-      "title": "비행기 너도 멈춰! 수능 날 대한민국이 25분간 숨 참는 이유",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNDhkT2tobmI4SDRzbktMYTRhSGxtRU9zNjkzTnV2UTVyV19lRm9mZDJQOHBHeWJLeC1aNlBUdlpHalRoME9ZMUs4LThObHQzczRMM0hDSHdCY2J1ampKVEJ5b0NsTmRBOUE?oc=5",
-      "publisher": "대한민국 정책브리핑",
-      "publisherUrl": "https://www.korea.kr",
-      "official": true,
-      "publishedAt": "2026-11-18T17:00+09:00",
-      "tags": [
-        "수능"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "fb173018e739",
-      "title": "수능 부정 행위 대응관련 대국민 담화문 발표",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3dG00b1ZuLWtRUjNZU2trR1JMNUVHUzkxOEt3NFZwakZ1TnplWDZ6OURFVHk4bDFCZGxDY0NmMktoeThjNFlnZDZwOU1UcFlHSTFVZnM2UkJhN2ZLSUhBRk9HZS1ZVXpoLThyTHBQWHdaRlJ6S3gw?oc=5",
-      "publisher": "대한민국 정책브리핑",
-      "publisherUrl": "https://www.korea.kr",
-      "official": true,
-      "publishedAt": "2026-11-17T17:00+09:00",
       "tags": [
         "수능"
       ],
