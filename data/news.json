@@ -1,7 +1,387 @@
 {
-  "updatedAt": "2026-12-22T11:31+09:00",
+  "updatedAt": "2026-12-23T09:58+09:00",
   "source": "Google 뉴스 RSS 검색 결과(제목·언론사·링크만 저장)",
   "items": [
+    {
+      "id": "8a014542adba",
+      "title": "교육부, 대입 정시모집 앞두고 원서접수 안정성 강화 방안 마련",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SMUVyUXdIU0ZmVWhSU3ZCbHFSdGJ4bV93Qi10Y284VVFzMTVBaUhjcXljZEdacDRxa2dUVjRMRkpNM24yaURQZG5seWNRSVlYbUh4cFVaZw?oc=5",
+      "publisher": "데일리안",
+      "publisherUrl": "https://www.dailian.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-23T08:55+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "a65ffd6ace58",
+      "title": "전남대, 정시 916명 선발…지역의사전형 9명 모집",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVm80RnM4MWhYN3R0RTZPSGplN1ZHNkRqZzBGdV9LMV9XcVctVG1MX1JGSXprcFI1WG81X1YteV9kcW5CSXR0TEFyd0xpTmFRZmo5VGxiN0podzNOcEo4Sk5mcG1qUjVzNXg1SjNQUEluZ3lxUlNrS1BWWlpFQUZIcw?oc=5",
+      "publisher": "이데일리",
+      "publisherUrl": "https://www.edaily.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-23T03:37+09:00",
+      "tags": [
+        "대입",
+        "의약학"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "other"
+      ],
+      "places": []
+    },
+    {
+      "id": "ce620d304d09",
+      "title": "곡성교육지원청, 꿈을 찾고 배움을 설계하는 고교학점제 이해 캠프 운영 > 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nR0dJYXFBS0c3elFCVDFHNFhQbjNRX29SdUpCSVlEVDdwcXdaelNFRGZ2MEpDRHMtYnpKZzFSb1RXVU9hS1o5RXZWYw?oc=5",
+      "publisher": "더코리아",
+      "publisherUrl": "https://www.thekorea.kr",
+      "official": false,
+      "publishedAt": "2026-12-23T00:49+09:00",
+      "tags": [
+        "고교학점제"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "c7833cb85640",
+      "title": "고교학점제·내신 5등급제 대응…양평교육지원청, 학생별 진학 설계 지원",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Jc1h4WnBoazRuM0l6dk96MkZLSTE0R3NXaFFhMFdBVEszNXduM2xEQndPMGtXVUFocnZ3YnZSZ0t0dDk3OTlyem0zelpXaTlhR3VYZ0g3NGp2aUVkbzgzOFRrMzY1b1hrekhV?oc=5",
+      "publisher": "팔당유역신문",
+      "publisherUrl": "http://www.hanaronews.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T23:19+09:00",
+      "tags": [
+        "내신",
+        "고교학점제"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [
+        "gyeonggi"
+      ],
+      "places": [
+        "양평"
+      ]
+    },
+    {
+      "id": "e348c8c3f988",
+      "title": "시험대 오른 고교학점제 [전국 프리즘]",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ldkZhTXNab3ZBeVk4Qjg5M1RXRUl1X2JUZEY5dm5KRmRBYnZPU05TcGpYNDFIUlM1dy1jZnZSOW5yVFg3ZkpmVDM3TUU2SThfLUpzYmxaNDRWT0d3ZENDOTdReTZ5UQ?oc=5",
+      "publisher": "한겨레",
+      "publisherUrl": "https://www.hani.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T19:46+09:00",
+      "tags": [
+        "고교학점제"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "fda6780812a1",
+      "title": "[부모, 학부모가 되다②] 지각 6번에 서강대는 만점, 상명대는 감점…학생부와 2030 대입 읽는 법",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FQjd3MzVzT0U3V2Z5YnpFdDFhaENzdjBYQU5KQXg0em9wYnpZMXlvcDV0c2dMLU9DZWhWRDZMNVQ2dndReUhNYW9XOWNpdzJBSE5HQWkyTWJxNm0tcWNYWld5Q2pRUQ?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-22T18:00+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "572ece0ad761",
+      "title": "[교과서 속 서울대 면접 ①] 면접에 나온 선택 과목 22개 중 17개, 수능에 없다…고교학점제 시간표가 면접이 되는 이유",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5U2RLUEF1dmJZMy1oUXdNMnZqVE5IalFEV0lmY1d5azh4ak9UVHAzekhlUEFfdFU1WG9aUFdRTUNrZzAyQndVc3hDcDg1ZTNsblJWOGhmenpjSWxmREFwQ3JEZjhlZw?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-22T18:00+09:00",
+      "tags": [
+        "수능",
+        "고교학점제"
+      ],
+      "stages": [
+        "university",
+        "high"
+      ],
+      "regions": [
+        "seoul"
+      ],
+      "places": [
+        "서울"
+      ]
+    },
+    {
+      "id": "b13deeb85f80",
+      "title": "[단독] 내년부터 수능 모의평가 OMR 답안지 성별 표기 없앤다",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vNzVYRUktalJwT2FfZEM2TTlycTR3V3owdlptT3M4dVFDNEpQeVUtS2R4ZDFNenNtd3lqcTlsSW1mRzV0VmNyREc5ZnhfX09JZ0V3dVE0UjJKWkJscjR6eGlOQ2VJUFN5blZGSmpEb9IBc0FVX3lxTE1sa3NuOVRlUzlXcDhUbGdnYVV6T2E4SVpTUTlfTmFmeFhKZ05GcEhUQWwxczBpcGFBU1Q0bGkxeS12eVM4SUUxRHhDQkFzanhGdG94UGx6Z2RfT01TX0J1RndBSVp5OHh4dnlxcFpnQUNweTQ?oc=5",
+      "publisher": "여성신문",
+      "publisherUrl": "https://www.womennews.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T17:40+09:00",
+      "tags": [
+        "수능"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "530f77acbb5e",
+      "title": "[2027정시] 검정고시 대입전형자료 온라인 제공 신청 30일부터.. 수시 때 신청했어도 다시 해야",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uZE0tRUM2cDlTUFJ1Ml83Y1A4YnVFT3ZDZTdybEt5ZGtYUGg0d2xLcU5uUVFaTnFtSloyNmV2aUlXeFpsb0NTelRjQV9QX0JwWG1OV0pfNUZvb0RCb3huR25Cand3Nk9Dbnc?oc=5",
+      "publisher": "한입신문",
+      "publisherUrl": "https://www.hanibnews.com",
+      "official": false,
+      "publishedAt": "2026-12-22T16:38+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "60d2ced07ca8",
+      "title": "교육부, 학교폭력 피해학생 후속 보호 강화…졸업 전 사안 대입 반영 추진",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JcjJLX3lqYUlzUG0zRkpINnBQaVJCZVFsOE1sMW5zNE5yUE9nSWswakxsX2dMZWl3OVRFUi1rNGp6UUdTaFBUSUdjbTdqbzl4SVlfNzNyUzEwNksxWC1PeG5PeG5CYnVZ?oc=5",
+      "publisher": "DWBNEWS",
+      "publisherUrl": "https://www.dwbnews.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T16:26+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "03ee47d9196f",
+      "title": "'교육부 장관 공백' 한 달…서울대 10개부터 수능 AI 부정행위 대책까지, 새 장관 앞 현안 9가지",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmZVljRmtQaVgwZnJGekpqb2ZLdmRfZ0wzMElGb01BSHhpVXBwLWpZRkdJbUFZWWtoRXJfRTZ1X255QTZUX3cwVzhqTmk3SFVlS1l5OWd2X2NMLS1lQmlBcm0zc2J5QQ?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-22T15:13+09:00",
+      "tags": [
+        "수능"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "seoul"
+      ],
+      "places": [
+        "서울"
+      ]
+    },
+    {
+      "id": "f9b64fa5c009",
+      "title": "당진 호서중학교, 3학년 대상 고교학점제·진로 특강",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Edk8tMHlPV1VzWkg5Znp2eG9odGFIRE9ZWmJiM2VKRm1ybU1GSXR2Ri1odWYwaFJFdG9KS2JWUXdVc1AyaGZWWkJ5MkxyMGZRcFdNY2hlMzRNN19DMGw1NVhSU3JxbFVl?oc=5",
+      "publisher": "당진신문",
+      "publisherUrl": "https://www.idjnews.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T15:12+09:00",
+      "tags": [
+        "고교학점제"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "8854d5acff78",
+      "title": "교육부, 대입 '원서접수 먹통' 재발 방지한다…경쟁률 공개시간 통일",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tcEVvc0F3c0FoWENRbXhoeE1FZFBrQXhhNG9CV25WazlDTTlOLXlXWkJNYUFMelhORTZvcmxQY2FEN2l5MVZwcFZ2cUtveUt5dXZHektiRk00ZTBwX3dOZTdfdnZ5a196SHVyVHNQcl8?oc=5",
+      "publisher": "신아일보",
+      "publisherUrl": "https://www.shinailbo.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T14:12+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "bb581dad6389",
+      "title": "대입 정시 경쟁률, '마감 3시간' 전 마지막 공개…교육부, 접수 현장 '직접' 점검",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1leDExZUh3VVBIQWhCcXRVRUNnU1lhSnMyZVRDd2lvVlFURURGMHdBM2x2cXJaanNEaTBOV25UdXNxcWlXSGtIMmpFYTd6SGc1aXlwZEYzcTRSTFc3eGJCVw?oc=5",
+      "publisher": "KBC광주방송",
+      "publisherUrl": "https://www.ikbc.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T14:10+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "df50a61430e1",
+      "title": "2027학년도 수능 만점자 4명…평가원, 난이도·변별력 출제 방향에 부합 평가",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85VkpEZWFJMFB6eTh1ZDV2dWthLTFEcTFEWFdRcGR5TzBEMXhwckozeFBNMkU5QjFfYzQ1eUg4bzRORnhsNkZGMHFNc2tqTlJ0TEtpajNTSUZlWmhQTzBDZ1Z2dG4xaTZC?oc=5",
+      "publisher": "에듀인사이드",
+      "publisherUrl": "http://www.eduinside.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T13:35+09:00",
+      "tags": [
+        "수능"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "bb37344a52f5",
+      "title": "동두천양주교육지원청, ‘양주 배정이’로 중학교 입학 정보 한눈에",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAtLUlsSm9yYlhZeEhfQ1hLWmxINkJXbmQxRWVtXzNmRm5UaFdMSUV5cDVVb2FQek01VVdUVXR0SFdDWVEw?oc=5",
+      "publisher": "뉴스줌",
+      "publisherUrl": "http://www.newszoom.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T13:20+09:00",
+      "tags": [
+        "중학교"
+      ],
+      "stages": [
+        "middle"
+      ],
+      "regions": [
+        "gyeonggi"
+      ],
+      "places": [
+        "양주",
+        "동두천"
+      ]
+    },
+    {
+      "id": "b49caf600719",
+      "title": "교육부, 대입 원서접수 공공성 강화…수험번호 체계 전면 개편",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Yd04tUDNjYVhsNmM5cUhXbGE1d24yT3BXZ2NTUHBmVVFGdi1FUG96TW92RmhLM0Q5YTRveXdfSWNSdVhNb3ZtX2liZG1uQQ?oc=5",
+      "publisher": "전자신문",
+      "publisherUrl": "https://www.etnews.com",
+      "official": false,
+      "publishedAt": "2026-12-22T12:00+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "dbf9602cab9a",
+      "title": "과부하 테스트에 모의훈련까지…대입 원서접수 '먹통' 재발 막는다",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tMkJHemlybW9HZWxpSmk2a3hOOVBtLVVYNWJ6cWRKNTdCR0ZMU0dkS3hwcE12ZndqUHNtd2pFS2czMDliSzBDT0V5aFE5c05UOUVhSXlvWEc2V3fSAWBBVV95cUxNMWh0cE9tT0V6VmUtOFN3cTRERk53c3U2b0MzaEpYT3lrcFlxcVE5UkhPMnN6Z0xuZXVSMGs4WjgxMU0zT01saFhaNU44elo2WkF1SmlXb3gyNmxvM3lseUs?oc=5",
+      "publisher": "연합뉴스",
+      "publisherUrl": "https://www.yna.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T12:00+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "c9ee5e33bd8f",
+      "title": "‘수시 먹통’ 재발 막는다…“서버 2배 증설, 과부하 테스트 완료”",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0owOXhpUW9DSUJiREp0T0NLTm9VbE9wRWszYWYtV0Vibk1VUEdoeTNkQnNPWHZwbExsZnBWODF0a2dqYnVURGpsNHduSmFPTnFDb2lPSl9tVmc3c3RoaFhFNVdZNDNDdk9FVDc4Tlp3T2NyOXJhdllJQU83c2xSYQ?oc=5",
+      "publisher": "이데일리",
+      "publisherUrl": "https://www.edaily.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T12:00+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "5816132a9aed",
+      "title": "서산교육지원청, 미래설계 고교학점제 배움자리",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fRF9POUJPVmRxREIzSU8tUzFySGs5Q3Q2UVlkREVwN0JJRWVPZW9kRFlCRjFrcTA3RHV5MG9OZDg0V05zQm9wa2xPWTBjRC1MRXY5YV9HVUJIdG1Ta0tmVFVpMXJPalZOb0dwRG11OTY?oc=5",
+      "publisher": "로컬투데이",
+      "publisherUrl": "https://www.localtoday.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T10:31+09:00",
+      "tags": [
+        "고교학점제"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "2040b1bbeb68",
+      "title": "'공부 0시간 졸업장' 시대, 대학은 과정을 본다... 2028 대입 변화는 수도권 주요대 중심",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2NmNhb2tOdFRJRlhsa2Q3V3h0TXBZTVRPSjdmbngwSWxiejE3SFo1ektqMkFMRU1wY0MtZDBMRl9HT2MzSzBpbWJ2c1R5RU5Pamx6Z2YxTmZvUzlPUTFZTGZBSkVDUQ?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-22T10:00+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
     {
       "id": "c39a76e79443",
       "title": "곡성교육지원청, 중3 대상 고교학점제 체험 캠프 운영",
@@ -18,6 +398,61 @@
       ],
       "regions": [],
       "places": []
+    },
+    {
+      "id": "22391724b687",
+      "title": "고교 졸업 때까지 학폭 조치 대입 반영…교육부, 대학 입학 취소 근거 마련 추진",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XOFM1dVAxTnBuM2RHbFdhUDA3TGw4ZkVfQ3duRUd0SGVHa1Q1YmgxU0o4SFpGT0RqeTgwOUNuZElmMUt2RC1oM2w1RTZNTXp3M2VyOUJtelozaXpFTUJoRnJDSHNMdw?oc=5",
+      "publisher": "일요신문",
+      "publisherUrl": "https://www.ilyo.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T09:34+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "2625b3da58be",
+      "title": "교육부, 고교 졸업까지 모든 학폭 이력 대입 반영…합격 후에도 입학 취소 가능",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByZlVVUnQwbi11dU52WS1UT2J3NFVQbl95VEQwTVZ1MGI3clRqV09hRTU0NGUtSjNfV2Q0TE5CUGlrUzRpRUx1QTJJcy03N0xXcDdjcVhFTGJuVzFWSzJUMW9nYVpOTXc1U2c?oc=5",
+      "publisher": "nbn 시사경제",
+      "publisherUrl": "https://www.nbnbiz.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T09:31+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "41b86f762657",
+      "title": "1969년 중학교 배정 추첨기는? 서울교육박물관",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PRnB4NURJTG9lWVFqb2tHQUp1NXI1Umkwb2ZZV2Y1d1NvOEs4TDhwelAtajlmUFIwM1kteVM4bWNxUi1RS25COFVsa0Zsc2wtRmxKR3o5NGFRWUF5cGdjakhqNlc5MUlXY2MwcWR3?oc=5",
+      "publisher": "www.famtimes.co.kr",
+      "publisherUrl": "https://www.famtimes.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T09:11+09:00",
+      "tags": [
+        "중학교"
+      ],
+      "stages": [
+        "middle"
+      ],
+      "regions": [
+        "seoul"
+      ],
+      "places": [
+        "서울"
+      ]
     },
     {
       "id": "59832a17a056",
@@ -37,18 +472,18 @@
       "places": []
     },
     {
-      "id": "11f6516de688",
-      "title": "곡성교육지원청, 꿈을 찾고 배움을 설계하는 고교학점제 이해 캠프 운영",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Bd1FTaHp1UEUwYWVEdG96a0lNbjRZZld3RUZic3BiWjZOZi03eHZmMkEyT0l1NzAxZFBPQlRVMEhzS2QxUnJ6RFdkUFd6T3hJVmN4YVl6M1NaSFhtUjZKQktpenBwSGdR?oc=5",
-      "publisher": "전남교육통",
-      "publisherUrl": "https://www.jngjedu.kr",
+      "id": "8e24fcb5924e",
+      "title": "교육부, 졸업 때까지 모든 학교폭력 조치 대입 반영 추진",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1SR2p5YmExdHdMaGRPdHNhSndscG5Cb0s5eTJRSVhtTlZXR3FVQkc2a1JJVEo0WWZ0TmdvVGxBbnIybzA?oc=5",
+      "publisher": "한국공공정책신문",
+      "publisherUrl": "http://knpp.co.kr",
       "official": false,
-      "publishedAt": "2026-12-22T08:54+09:00",
+      "publishedAt": "2026-12-22T08:56+09:00",
       "tags": [
-        "고교학점제"
+        "대입"
       ],
       "stages": [
-        "high"
+        "university"
       ],
       "regions": [],
       "places": []
@@ -72,6 +507,40 @@
       "places": []
     },
     {
+      "id": "624ad0e39eef",
+      "title": "고교 졸업까지 모든 학폭 이력, 대입에 반영…입학 취소도 가능",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwYTNxRTB6YjZEUEI5YlVUSWZHRjFiZWszb1QwUmJCbUJzY01zTjBBZUF3RC1xTnA0YjM4aEtnYVNpNnpFVWVWQ0RBU2c0UWJrV0NGTVpva3M1UTJyZUdsNE9iZl94bFk?oc=5",
+      "publisher": "연합뉴스TV",
+      "publisherUrl": "https://www.yonhapnewstv.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T05:42+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "5237e1c0e852",
+      "title": "교육부 장관 공백 한 달…새 대입 앞두고 길어지는 '대행 체제'",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CTXhYa2lTWHl3TXJESTRsY2w4WTk1RWtHN2hscmJtSl9TR1NtODE1OEhjbFBaVUY5Qk1ybkV1bnBGVUZkVkdoMEJsNDB2c25iLWROSkhEdTcyUQ?oc=5",
+      "publisher": "뉴스1",
+      "publisherUrl": "https://www.news1.kr",
+      "official": false,
+      "publishedAt": "2026-12-22T05:00+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
       "id": "2077dbbe42ca",
       "title": "“데이터와 적성으로 설계하는 나만의 고교생활” 순천교육지원청, ‘고교학점제 이해 진로캠프’ 성료",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94azBSR3gxbXNTZlA1YjdLYjlrNEJON0RUd2F0YTB3aXhtU1UydElLMFpDSEZSQUNnRzVLbVdxWWJkbVo3ZVd1eEVENA?oc=5",
@@ -84,6 +553,23 @@
       ],
       "stages": [
         "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "032ec202caf0",
+      "title": "모든 학폭 이력 대입에 반영...입학 취소도 가능",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6SE1tWVNMVmhYUzB1VEVyVHhtelM3VGg2ZGwzTmRHMmhJZjNxdlJNSXJoRGVmcUtPejQ0WlRkZzdoa2VxVW5EMWlDYlpOYVZiSV9xY1VSUkhITDh3Znc?oc=5",
+      "publisher": "YTN",
+      "publisherUrl": "https://www.ytn.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-21T23:16+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
       ],
       "regions": [],
       "places": []
@@ -125,9 +611,9 @@
     {
       "id": "8325d9ad4160",
       "title": "내신 5등급제 직격탄…부산 자사고 2곳 정원 미달 ‘굴욕’",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGJhMmt4MmUxVDFtY3RLVHBlWkw4aW9GMkh4OXNuZ0FMOHkwSUFhS3JZeUItcTdJMDV0MFN3VDhuUy0tWDNudGZWOU5sUTdqaGtuTHZLdzNYbVQtZnQzcldmU2lCSlhmV2hRMW40ZFZseXZWYVBSN05XLXlqWnVBQ2M0T2QzeHhvUDV3Xw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0F2VTZaMXpTY3U4ZzBqa0sxaXRxT0R3N3l1MU5zNElpNF9PYi1aOGtZX0VCUVFOSkhBaDlsV1FLSmJwMUdCaHJ6bUJ1ODNrVW5YOG5zTmVCTzJzTDdVUl9RM0lJQVAyakNpRi10cVc4MFhkUnY2QlpNZHBUTUtjLWVvSndqQ2FxV1Aza0R3?oc=5",
       "publisher": "국제신문",
-      "publisherUrl": "http://www.kookje.co.kr",
+      "publisherUrl": "https://www.kookje.co.kr",
       "official": false,
       "publishedAt": "2026-12-21T19:34+09:00",
       "tags": [
@@ -163,6 +649,23 @@
       "places": []
     },
     {
+      "id": "739b8bf9f332",
+      "title": "원서 낸 뒤 학폭도 대입에 반영…교육부, 입학 취소 근거 마련 추진",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01blhhMFpfN1N2UVJaMFFxa0FlMzIzOXVLLXhBMnQzS1Z6TEpfUUp4Y1R0dmJ5bWNZOFJqSTlaM3BYaWhiSGxvVUtYVVEyNDRfT0E3RHNjWDJFWjk3QzVEc0dZLW84dEk3Z09DY3VB?oc=5",
+      "publisher": "뉴스후플러스",
+      "publisherUrl": "https://www.newswhoplus.com",
+      "official": false,
+      "publishedAt": "2026-12-21T17:50+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
       "id": "5269bbd65fea",
       "title": "경북교육청, 중학생·학부모 대상 고교학점제 박람회 개최",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkakNUWlZ3dExMTFpDN2ZGMkVNRmhjUEZsOE1jOHY1cGR2SGZYbnBqUG80dGxnVW5jSEtLanl5QkRyeWUyTUhzeFU0Q2JjWThmWVRFMDRUS2Y5LVJJcmR2S2I0c1VKUkk?oc=5",
@@ -184,6 +687,23 @@
       "places": []
     },
     {
+      "id": "40acc2ae7951",
+      "title": "고교 학폭, 졸업해도 대입 취소 가능해진다? 교육부 제도 개선 방안 총정리",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mci1nQWVDS3ZTZDVCeTdvSDdHdl80Umc0Ty1YZDFZdWtycHFRTHQ3elpTWDRjWWV0QWU3QlVWWnByV1FCbGU3M0o2Qm9FWk1pYnpB?oc=5",
+      "publisher": "뉴닉",
+      "publisherUrl": "https://newneek.co",
+      "official": false,
+      "publishedAt": "2026-12-21T17:05+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
       "id": "a2048c038892",
       "title": "서산교육지원청, '2026 미래를 설계하는 고교학점제 배움자리' 개최",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Zelc2RTNYa2F3NjlrZENvbHNRYjFQV253dEJ4NGxocEZLSXB1OWV0MUxIdUFiT3pHTGR6NEJVZFdxcDJXU3lmUl9FR094OVdrRkVrN25ZTDBEaGJWd1ZuZmhLc3FNajdyUHc?oc=5",
@@ -196,549 +716,6 @@
       ],
       "stages": [
         "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "afc9d1bc3bdc",
-      "title": "서산교육지원청, 고교학점제 배움자리 개최…학생 진로·학업 설계 지원",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hYzBXYUxTNm9RSWYtV2ljV3JxMXpkVThUUkdFcXNhT0EwcGhFYnhZdWNUVXF3cm1pVHNxdDY3WHdRbm8zMXF3M2dBY3hBclFENlR3bVJJVWctUkxQZzYxbDFWX2NvVkU1NjEycnFR?oc=5",
-      "publisher": "뉴스홈(newshome)",
-      "publisherUrl": "https://www.news-home.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-21T15:21+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "951a27d27da5",
-      "title": "겨울방학에 생명과학 실험하고 학점 취득…학교 밖 고교학점제 확대",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Mb2p2aE50VVllUjIxQm9wY2F0LTBxTkM4TW5fcVFLZ2xmNnZETl9zOTZYdkxtNHpvVUE0dzQxLWdLOXZGZWZ1c2hHcFQ0STNqVmtlTGd6ZXRpLWtX?oc=5",
-      "publisher": "뉴스핌",
-      "publisherUrl": "https://www.newspim.com",
-      "official": false,
-      "publishedAt": "2026-12-21T12:00+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "5f7eff28c813",
-      "title": "경북교육청, 중학생 대상 ‘2026 고교학점제 박람회’ 개최",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4R2RncEd1dFlfT2ZPXy05R1VBTF9EdEpLTTFfTWRPT1VUNEtCNFFqSS0yWXphaXJYM1hPU2U2NXJ0Smp4YzVWaDFfbjB6MmkxUVpvVTRMb2xUOTQ5U1lJQ01UaGZtN1hSWHRpc1JrZkFSUQ?oc=5",
-      "publisher": "웹이코노미",
-      "publisherUrl": "https://www.webeconomy.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-21T11:19+09:00",
-      "tags": [
-        "고교학점제",
-        "중학교"
-      ],
-      "stages": [
-        "high",
-        "middle"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "84605d20df9c",
-      "title": "김영수 교수, 지역의사제 성적 위주 선발에 쓴소리…\"지역 봉사 의지 심층면접으로 평가해야\"",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PdnRQYmpLSE5YejZfM29qRXVqeDNWUTJDenBZS1NwSGlSMEl2WmFIbERkWU5lYldreHBfWU9nc21TekoxWjdRZFpRMzJHWGdyUkxXcg?oc=5",
-      "publisher": "MEDI:GATE NEWS",
-      "publisherUrl": "https://www.medigatenews.com",
-      "official": false,
-      "publishedAt": "2026-12-21T09:58+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "406c5658d60f",
-      "title": "[2026년 결산]지역의사제·공공의대·국립의대 신설...의사인력 양성체계 재편",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YTG5hSGp0bFBSbVZWVkt6TDF0c3JLYjVSWG9UcWMzWnFRNVFKRGhDVWRxUlg3TGJUWHNJdjVBOHpmTVdiSmJ4LVZKajRudnBpS25VLWQwQmxxX1cxTnk0bUxxUkJ5aFRxaVE?oc=5",
-      "publisher": "의학신문",
-      "publisherUrl": "https://www.bosa.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-21T06:00+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "a1c3f1b3301e",
-      "title": "나주미래교육지원센터, 고교학점제 맞춤형 대입 전략 제시",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6eXltNW5jTnBuRm4wMHZaaFp2Y0NQUHFDOUUxUnFyUXJmb1hTUFlsczlvcHNWUEtNYVA2eUZRNS1sZk5nS3o4QUI4MVpFY0p0Zk9PMFFMMFpNd3FwOF90N2p1b0s2Z0E0SHpscQ?oc=5",
-      "publisher": "나주투데이",
-      "publisherUrl": "http://www.najutoday.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-21T01:24+09:00",
-      "tags": [
-        "대입",
-        "고교학점제"
-      ],
-      "stages": [
-        "university",
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "b5be4ffb8fa2",
-      "title": "[고교학점제] 처음 고른 과목, 실제로 들었나…중·고교생 37명이 교육부에 낸 요구",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jckI1Q3JmUnRtbVhTQ253SXl6YjZyY1l4bkxpWHAtTVZUWFJHVjRWOHdoREJ0LV9tRVVMZXB1azBhbUNSOEprYzZmaXVPNEJkTnVUUm0xcWpXUngwVUROM2szeTc4UQ?oc=5",
-      "publisher": "교육을 비추다",
-      "publisherUrl": "https://www.kyobit.com",
-      "official": false,
-      "publishedAt": "2026-12-20T19:00+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "aea521a8d524",
-      "title": "나주미래교육지원센터, 고교학점제 맞춤형 대입 전략 안내",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBVX19lNXVFWGwwcHBsQUpMR25RaFczcXBpTFZZcGNMZk1iRTdqN29UemhuRlVMcmpNeW53bmo3QUhvYnlH?oc=5",
-      "publisher": "일등방송",
-      "publisherUrl": "http://www.ibnews.or.kr",
-      "official": false,
-      "publishedAt": "2026-12-20T18:59+09:00",
-      "tags": [
-        "대입",
-        "고교학점제"
-      ],
-      "stages": [
-        "university",
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "6ebb7daa8549",
-      "title": "2028 정시, 고3 마지막 내신까지 보는 고려대…충남대는 1학기까지만",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SWEF6TzFpSzdKR2RpVUlLdVpqTFZ2SUg0eVRYdm9qTWNqMnJTbURWSVdaTUFIX3lFbHNobHQ2TmlJUm5CeG4yQVZERldCOXVRMjI1M3RmekVlTmUyYTMxcDRKRDZkUQ?oc=5",
-      "publisher": "교육을 비추다",
-      "publisherUrl": "https://www.kyobit.com",
-      "official": false,
-      "publishedAt": "2026-12-20T18:00+09:00",
-      "tags": [
-        "대입",
-        "내신"
-      ],
-      "stages": [
-        "university",
-        "high"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "3bc41a90cf61",
-      "title": "내신 1등급 받기 어려워서? 자사고 경쟁률 10년 만에 최저",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JTEZsX1lMODNnaks4c1QxdkZQVTE4Y3diOUtSbkhUSVJtdWN2NWNSb1QxQV9OaGY5RjBKNUppMGNZY2dKMFcwSWU5bW1XNjhla0JlTkVORDZxVVQzTXZlT2FseVBfZWJMSThjVG9mWXhVSTTSAXNBVV95cUxOSUxGbF9ZTDgzZ2pLOHNUMXZGUFUxOGN3YjlLUm5IVElSbXVjdjVjUm9UMUFfTmhmOUYwSjVKaTBjWWNnSjBXMEllOW1tVzY4ZWtCZU5FTkQ2cVVUM012ZU9hbHlQX2ViTEk4Y1RvZll4VUk0?oc=5",
-      "publisher": "한국일보",
-      "publisherUrl": "https://www.hankookilbo.com",
-      "official": false,
-      "publishedAt": "2026-12-20T16:35+09:00",
-      "tags": [
-        "내신",
-        "고입"
-      ],
-      "stages": [
-        "high",
-        "middle"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "b3d4b5ae4a8e",
-      "title": "내신 5등급제 도입에…명문 자사고 지원자 18% 줄어",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50Rk9Wb1R6SVNlMWlVcEJmZzBSQk9ZVTk3b01VVnpoTEpydWVZOEZaVTR0V2ltQk50aVN6M1YzalY4UW40enZBRkZZclVJUnl2REHSAVNBVV95cUxOYXZad3hPOXByelpQRmNYWDhGc29YSi1IZjZmTWIzaFpvSzJOLWVSX01ZWHBCdVgtTnMtWjlIVTdkZWtwUzJHa3V5dXdzbFlDV0JPQQ?oc=5",
-      "publisher": "서울경제",
-      "publisherUrl": "https://www.sedaily.com",
-      "official": false,
-      "publishedAt": "2026-12-20T16:32+09:00",
-      "tags": [
-        "내신",
-        "고입"
-      ],
-      "stages": [
-        "high",
-        "middle"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "01e748452473",
-      "title": "[2026년 10대 뉴스] ⑦2년째 표류 고교학점제...\"선택권 격차·교사 부족 그대로\"",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13NzZzaXRnUmNTS1hTT3hUdzEyRHNrZFRGb1hUb0Z0ZU9wQlpFVVU2b2ZFNVFEdDlQQnZWcmZzUTFCeVBoZWs3YkZLZzNsREIyaHB3Rmh6ZUh4ay1zaW5iQWNteUM4M2M?oc=5",
-      "publisher": "교육플러스",
-      "publisherUrl": "https://www.edpl.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-20T15:47+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "73ddaa21d658",
-      "title": "청양중, 고교학점제 연계 맞춤형 진학 설계 프로그램 운영",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxM1ZzUDZ5cXZSWS1DdXZQUHJCb3pXdHhfWExEZW5CNUdCWnZoamtnU3A3czFLU1ptSl8zbUlmN2lTbUs4bEFRWGl5M2U5YTN3bU1SZ2s2NndpN20taVd0NXhHdHdqNzY2amRwWEZVSdIBc0FVX3lxTE1WNk4yUlBjWjloNldYTEJNRUxJTXd2alBYcktlMWlsSzhxVDVoN0l6Q2pJNmg3bWk3YXJrZ3BjQTI1eDdMeldhdFVFWXNuZjc1NGpLb2dKbllIRmpYNXJXanR5QU15LWVUNHJLa1g4Q2kxWnM?oc=5",
-      "publisher": "대전일보",
-      "publisherUrl": "https://www.daejonilbo.com",
-      "official": false,
-      "publishedAt": "2026-12-20T13:10+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "9e8ce2e6e959",
-      "title": "전국 자사고 지원자 수 10년 중 최저… 32곳 중 13곳 미달",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNclJjb2ZyYzV1MklzUmIwRmlWWmVwVlRoajN2TS1OSHo0M0U2Nl9uTnRJN2pzLXBRVWxnM09kOFBleWRCZVpsaGJ2WlNsdzBLcUxmbnB5TGlYNlNtVDJZNWV6QzFDSlJrMmtoaDRRSlBhM1JDTHFiMW9DeTJDR2NGM0xJNHJsbVU1MkHSAZ4BQVVfeXFMTkJmLVFDTDF2ZlloM1F1VVM2eTg4eFRDY3BNWFN6NERlUm9NZDBTQXh3WFJBYVZjVFNDQjJCbzlTZU9UcGZJSEx4Zkt5NHhEbGFZdzdfZUY4QnhNMzN3eUNHTVdKODNlT2pld2tBcUZEeEYxaXdWQlZMX2N0OVFxZGlKQWRkbWJTQ1ctLXVNdEJwOFc2X3dXb2JOdFpBLVE?oc=5",
-      "publisher": "Chosunbiz",
-      "publisherUrl": "https://biz.chosun.com",
-      "official": false,
-      "publishedAt": "2026-12-20T10:46+09:00",
-      "tags": [
-        "고입"
-      ],
-      "stages": [
-        "middle"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "fe44ec4d1ed6",
-      "title": "내신 5등급제에 자사고 인기 '뚝'…지원자·경쟁률 10년 새 최저",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSY2xQbU5neXFOWDVMdl8wUVpzSkJleGRBMHl0WVJVM3VGTWgxNV81djk3TUhZOHlJTkljZVVFQkEwek9oWHZWUXhYT2xYUEtyd2NBekloRHlqeTNjOTJEeVBEdTkzTHhyWVE?oc=5",
-      "publisher": "www.hidomin.com",
-      "publisherUrl": "https://www.hidomin.com",
-      "official": false,
-      "publishedAt": "2026-12-20T10:26+09:00",
-      "tags": [
-        "내신",
-        "고입"
-      ],
-      "stages": [
-        "high",
-        "middle"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "38a463c24713",
-      "title": "경기고, 2027학년도 수능 만점자 배출…서울대 의대 3명 합격",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50QWxwamRmNTFFSVFOcUZic0RsNzQzTDBvQnpzUEc5R0FSRXRDM1dIaXdTNDNmVnF6YWctNnE2N3VObTU5SlZJQjJvd3BJZTRUWHM2aWVKS0F1NU9vLWZ4dUduaEhmRmIy?oc=5",
-      "publisher": "에듀프레스",
-      "publisherUrl": "https://www.edupress.kr",
-      "official": false,
-      "publishedAt": "2026-12-19T17:00+09:00",
-      "tags": [
-        "수능",
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "seoul",
-        "gyeonggi"
-      ],
-      "places": [
-        "서울",
-        "경기"
-      ]
-    },
-    {
-      "id": "63b528196b0d",
-      "title": "순천교육지원청, 중3 학생 대상 고교학점제 맞춤형 진로 설계",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6ZVFzM3U5NmJ1emFYcXN5akw0bnV6R1RtMTEtLV9ZbENJbC1iR3VFRnh2LURERlVlNVNKdlR2Xy16QVpya3hwZHdFT2tmOUFpTVg5SUt5WEFQaHQ4cHVTaW8ySlJ1QlJudFZjTA?oc=5",
-      "publisher": "호남교육신문",
-      "publisherUrl": "https://www.ihopenews.com",
-      "official": false,
-      "publishedAt": "2026-12-19T15:38+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "b56329454610",
-      "title": "나주미래교육지원센터, 고교학점제 과목 선택 등 대입 전략 안내",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PYXduajlLRk0wVU4yVnVwSXJMVUZEWkJEaldMS0FLWThZRzFFZERhbnYzMU13Nm12LTBCWlpQVUxUaUVPSkFmYy1RajMxc0twNUZGYlZuR3NVNlBvLXU0Y2d6ajBPVDRGR3J6NjlYOA?oc=5",
-      "publisher": "전남일보|진일보",
-      "publisherUrl": "https://www.jnilbo.com",
-      "official": false,
-      "publishedAt": "2026-12-19T13:56+09:00",
-      "tags": [
-        "대입",
-        "고교학점제"
-      ],
-      "stages": [
-        "university",
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "b2cd16a4f557",
-      "title": "부산광역시교육청, 첫 고교학점제 박람회 6492명 참여…진로검사 등 1351명 사전 신청",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIUjZ4UVJBYktqVDE1am9WN3hNbmU5UjZZblVva3VpcUY1Mk9CV3dVeVB6UWhBemplcklHZEdqdm9EaE5yMl9NU1hkZnZDRE93YndXdGxkdHJ3THd0UTkzWUltbnlrUQ?oc=5",
-      "publisher": "교육을 비추다",
-      "publisherUrl": "https://www.kyobit.com",
-      "official": false,
-      "publishedAt": "2026-12-19T00:14+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "df877a7dab20",
-      "title": "경희대 숙대 연대 등 4개교 '고교학점제 공유 포럼'.. 내년 1월 실시 '대구 12일, 대전 20일'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9paW5OM1RTRlhyeGNUWWlnN2JXRUktNGpjTWpWSmVmbXpEZDdVc3J0VVA5OERVd3pLOVRDa2RDSEN1UzFNdEJDcm5rdEVzaGhqMy11LS12T0l2ODhJMFQxdTdIbkVpbWhGVGVxWA?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-18T17:28+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "e15d337805c7",
-      "title": "‘최초 기출 공개’ 동국대 2027논술가이드북.. 논술 합격자 내신 평균 4등급대 “교과 영향력 낮아”",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XWlhEeDZaUExKdEtpM1BlSWdFX1k1cGJMVGkzbk9fcUZqV3ViM3AtTG11Ui1rUzBiR2l5Y1JUa3pyWWNQdDRkay1RUFJ3bHRhNjNqekpBZkgwbWU3d1F5enpPZmJWQkZiZmRjcg?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-18T17:28+09:00",
-      "tags": [
-        "대입",
-        "내신"
-      ],
-      "stages": [
-        "university",
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "1bbbb0f3354a",
-      "title": "[의대증원] ‘490명 지방확대’ 2027의대정원 3548명.. 전북대 163명 ‘최다’ 부산대/전남대 조선대 충남대 톱5",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05U29OajJEQjBOYW1wdGhEVVBpWDZTU1pzWURsUndTUHQzVW0yQWRjcjh1WUMxX25UMnlLcVprQzN4N29DTkxmbWFmblZ3U3RJdkVMZnlOM3VtOC1ONXdtVHZtN3B3Z0pfYndkSg?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-18T17:28+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "9a4fac182967",
-      "title": "[단독] ‘의대 최초’ 전남대 2026정시 입결.. 의학 지역인재 백분위 평균 97.53, 일반 97.5 ‘의대원복발 상승’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zV2stQkNSVE4tQTQzQ1FhZG5zc3h3blN1dk1VT3VBTUZaWFVGMVJRN3hiZTVPMlBWTEFzS1E1RWdMalFabnBzNnhybERZRFNzckVmWDdtSERyZjVkeGMxa3NfVGluYWM0OURFRw?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-18T17:28+09:00",
-      "tags": [
-        "대입",
-        "의약학",
-        "지역인재"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "5cc834a61b03",
-      "title": "[단독] [2027수시경쟁률] 의약치한수 지역인재 10.98대1 ‘전 계열 하락’.. 약대 12.87대1 ‘최고’ 의대 10.6대1",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mSktVeXNZWHVQVXUzcnhUR2ZwZk5VRHVwYVNpOXo5Ml9DRVRaVHlRMFhGdk0wVXpQdDZ3YlN5bEVyTFB2RlV1UWhEVE1kemdtM0ZtQnNpRDhoajY3NlJ1VE0yM1hncFRaMlNJTg?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-18T17:28+09:00",
-      "tags": [
-        "대입",
-        "의약학",
-        "지역인재"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "d957b54cd862",
-      "title": "[단독] [2027전국자율학교] 39개교 4484명 모집.. ‘지역인재 지역의사 농어촌’ 3대 특례 쓸어담는 대입 치트키",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PdFZ3dmJVdUdmTUlBU3lESW5zb0ZIOWN3blJTSjF0TU1rR015RUhMbWdlc0NSVEhOQW9zRU5LRUdJSm4xN08xNmEzaWszZ2dHcE1WaGU2M3lLMFl1VHBqVmxVUGdFYTlWTi1kTQ?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-18T17:28+09:00",
-      "tags": [
-        "대입",
-        "의약학",
-        "지역인재"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "10636ec2a250",
-      "title": "[단독] 학종확대의 역설 ‘상위대부터 의대까지 정성평가공백’.. ‘공정성 강화방안 폐지 불가피’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nOTRyaF9pUi1OSzd6ZGlBZjhXbi01RGpvTGNwY195azFFYnRjcTlhN3RwenI2dDliVW1OckVjRUdtZmg0cTBJSVB6Wi1OVGtTWmF2cDZFamxUXzVfY3JVQWw0Uk01OGlHM1R3bA?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-18T17:28+09:00",
-      "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "b6d8be095d6a",
-      "title": "[단독] 동아대 2025입결 정시 수능 국수영탐 평균등급 70%컷 의예 지역인재1.25등급 일반학생1.38등급 ‘증원에도 합격선 유지’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GeE01eWRyOWxfRnBCSk9HQ1VWXzh4Zmd4MjExMDN4Z1lQLTlmUTVDZ3VlT1doRnNUaGl1S0prVDNubHE1Q2hnOFMzX0FQMnBJeG9QZDg1eVh5cnJaTHNqTHNDSG5YTnAxcFNueQ?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-18T17:28+09:00",
-      "tags": [
-        "수능",
-        "대입",
-        "지역인재",
-        "내신"
-      ],
-      "stages": [
-        "university",
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "e4c4bcf881b7",
-      "title": "대학의 전문성을 고교 수업으로... 강원 고교학점제 수업의 깊이를 더하다",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJRFBURWdzWW5sVnlSRzk3c1NFMnFNNjFkLVQ5UTVlc1oyb3QxaVlCdnprWGZEX2dzUG1sX01PNElteXU5cGo4U1FxTnVkUmtXd1E4T0gtTkdUYklkNUUwVNIBXkFVX3lxTE51Y2lqWFRCNW9JWlJZOTNKd2l1b3RYRTdxNVRCMG54emJtV3Yzbjc0QTNhMFNaTlBFOXZPMjVEMEs2NzZQUkRuMEo5QnZ0QTdVOEFQYTBPRm44T3ZTMUE?oc=5",
-      "publisher": "세계로컬타임즈",
-      "publisherUrl": "https://segyelocalnews.com",
-      "official": false,
-      "publishedAt": "2026-12-18T17:15+09:00",
-      "tags": [
-        "고교학점제"
-      ],
-      "stages": [
-        "high"
-      ],
-      "regions": [
-        "other"
-      ],
-      "places": []
-    },
-    {
-      "id": "6e16a845d556",
-      "title": "2027 정시, 무엇이 달라졌나③…영어·의대·거점국립대의 변수",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CRWNXUmdVcE00TkhSZUYxUU5GSmlXWjlYdkw5MFRIbm1tbFRUTVN1S2p6bUdOMXpGLWk1QXFwU2ZrMHlDQmtBd0NzVEhtdEFvekVYMVVWNlNlMjdRd20tUXpkNnlaVVYtYVE?oc=5",
-      "publisher": "에듀진 인터넷 교육신문",
-      "publisherUrl": "https://www.edujin.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-18T11:59+09:00",
-      "tags": [
-        "대입",
-        "의약학"
-      ],
-      "stages": [
-        "university"
       ],
       "regions": [],
       "places": []
@@ -787,23 +764,6 @@
       "publishedAt": "2026-12-15T16:46+09:00",
       "tags": [
         "대입"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "a80a3f5feb0c",
-      "title": "수능·대학별고사 부정행위 더욱 엄격하게 대응합니다!",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HMkI0ekc3WWMzdjl3LUFBN3VmM1hvc3FnWjdtV0FROGFQYUQzY2ZnMi11Y0VXUlFlTnRUNlBYZG1RZ0FTTFZCb0M3QjZnMGR3MHBCMWRGTE03Vk5BaE1idGlrbFNkWTBOdHd4ZF9n?oc=5",
-      "publisher": "대한민국 정책브리핑",
-      "publisherUrl": "https://www.korea.kr",
-      "official": true,
-      "publishedAt": "2026-12-14T14:09+09:00",
-      "tags": [
-        "수능"
       ],
       "stages": [
         "university"
@@ -861,6 +821,27 @@
       ],
       "regions": [],
       "places": []
+    },
+    {
+      "id": "6cfda7076e38",
+      "title": "2027학년도 서울특별시교육감 선발 후기고등학교 신입생 원서접수 현황 발표",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiTDhpT3MyZVE5ay0xd1RycGs1Z3Rma0x3aWdMYjBWcTlsa3RjRktLQlluOVM5ZVZqUzBwRV9BaEdlZGlMY3FENUc5NWI4ajl5RFVvWWFOSlRNalpXMGJvQWh6S3pKUE5tVGlpMVhjMzdIS1U?oc=5",
+      "publisher": "서울교육소식",
+      "publisherUrl": "https://enews.sen.go.kr",
+      "official": true,
+      "publishedAt": "2026-12-09T17:00+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "seoul"
+      ],
+      "places": [
+        "서울"
+      ]
     },
     {
       "id": "423b41b5806e",
@@ -940,23 +921,6 @@
       "publisherUrl": "https://www.korea.kr",
       "official": true,
       "publishedAt": "2026-12-01T18:46+09:00",
-      "tags": [
-        "수능"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "9fa06e092a71",
-      "title": "2027학년도 대학수학능력시험 이의신청 심사 결과 발표",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxSXlIV1E3RGVlUFJQZERyY1ZPWHptNVRLV1NJWnlpOFJlS19uVVNjZUhkc2ZwY2JCeG1vWGdOUmZJWmpuZXNiTlA0QU9pUzFhQUxhb3ROeGNhNjRhQnIxMUtiSF9wS1VYZWJDT3RVQTJCMWVR?oc=5",
-      "publisher": "대한민국 정책브리핑",
-      "publisherUrl": "https://www.korea.kr",
-      "official": true,
-      "publishedAt": "2026-12-01T17:10+09:00",
       "tags": [
         "수능"
       ],
@@ -1072,6 +1036,23 @@
       "id": "9093b984e86d",
       "title": "내신시험 스마트기기 적발 시 당일 전과목 0점…최대 퇴학 처리",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LellYMWpmajhyMkdjV2xoc3JvWE1XQzltaklTNlFpSjhvcVE1ejBxMEo3NmV6SGI0bEkzMUZQcXB0MFA1aEtUbjVOeWE3WU1ubGlXbTJKQklVYWNZT0tqVzBfRkY4MVR2XzdCMg?oc=5",
+      "publisher": "대한민국 정책브리핑",
+      "publisherUrl": "https://www.korea.kr",
+      "official": true,
+      "publishedAt": "2026-11-24T17:00+09:00",
+      "tags": [
+        "내신"
+      ],
+      "stages": [
+        "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "32e6dbffc9b7",
+      "title": "중·고 내신 시험도 국가자격시험도 부정행위 엄정 대응",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95WVpQQ3FIRm1maG9NRC1YLTRJYVRIS2xyLXlPbTBFRkJScldLbkdXeGNiRFE2Skd6V1p5Smk5NGx4blNWM3NybF9CaGgwNjUyZUFkdXNPSzEyN0MxVVV5b01paDRwa2lrNWNRNWtB?oc=5",
       "publisher": "대한민국 정책브리핑",
       "publisherUrl": "https://www.korea.kr",
       "official": true,
