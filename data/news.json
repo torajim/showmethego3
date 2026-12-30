@@ -1,11 +1,144 @@
 {
-  "updatedAt": "2026-12-29T12:27+09:00",
+  "updatedAt": "2026-12-30T10:45+09:00",
   "source": "Google 뉴스 RSS 검색 결과(제목·언론사·링크만 저장)",
   "items": [
     {
+      "id": "93c141b7f95e",
+      "title": "경산과학고, DGIST 부설 영재학교로 전환…2029년 개교 목표",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45R3hxeU00SzV3U3BXUWhHNjRLUGxIdUpPZmN1dDBFcUZkQl9FVEh4TTAwb1RFNHkwMkFGUTJJbHJWQkgydnp5eDlxV0N3c1YyZmltTHJnSjY4T2JSdzl5M0tXMS14OEg0U29FNQ?oc=5",
+      "publisher": "베이비뉴스",
+      "publisherUrl": "https://www.ibabynews.com",
+      "official": false,
+      "publishedAt": "2026-12-30T08:40+09:00",
+      "tags": [
+        "고입"
+      ],
+      "stages": [
+        "middle"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "25ebc37d07a8",
+      "title": "[거인의어깨 입시컨설팅] 2028 대입 전형 변화의 핵심 가이드",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QcFBnVjdIRjNTcHdIZnJXdGtReWtlUWJrSGNqYnE4VlFzdlRWcXh5Z1Z5OEEzZW5EZ3RRaHVPWjJmeW5lUzVnRkhFZTZhZ0hCU3M2UEpWZHNsLU4x?oc=5",
+      "publisher": "뉴스핌",
+      "publisherUrl": "https://www.newspim.com",
+      "official": false,
+      "publishedAt": "2026-12-30T07:00+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "c51d9a84d04f",
+      "title": "[수능] 필기구·복장·검사 유의사항을 꼭 확인하세요!",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnlJam8yc1FEcXJhdEdwOGhtd1F1d0RhQWdzYkVvRVNNdld4MWNoaC10dzV0LUVEZmZwUUprZDBod0VobGhfMmhlb2VvM1JrN0VObzNQTGRJYzRiZE1LaGtkX20yU3hUUVV4YlFtcDN2UW1jTk0zTGpjbVNmX3BtNUpfS3Y2TnN1aHBXeUg1QWlEQnM3MzJ4SFpOUjVrSTJqR0RVNmNERy1XSF9VcHRHWDhXQlZhdw?oc=5",
+      "publisher": "대한민국 정책브리핑",
+      "publisherUrl": "https://m.korea.kr",
+      "official": true,
+      "publishedAt": "2026-12-30T02:38+09:00",
+      "tags": [
+        "수능"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "66593c9c1134",
+      "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WeFRKRW1KUUplZW4xdlR3Y3RXUzI5TEZhaXk1TWFjYVNmVmVoLTVid1NkQUhsTllhVVNxV0FIU1c1NHJmVmtMWS1uQzdLR2NzT0NEaXMtNHpCaGVUN1BOUHBhZmduRGt3akJoRQ?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-29T19:45+09:00",
+      "tags": [
+        "대입",
+        "의약학"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "seoul"
+      ],
+      "places": [
+        "서울"
+      ]
+    },
+    {
+      "id": "d0d7f61dabd8",
+      "title": "[단독][2027수시] 빅5 의대 최종 추합 124명(44%) ‘8명 증가’.. 전국 10개 의대 284명(45.9%) ‘하락’",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uYUxCV29Sa1V4ZWlCUVZteXQ3UzZFTENjUnJQRjNZNWpJTlpMeHcxdXYzSTVmejVnMk1iZG1SSVRZeXR3MThDd3dGWmIyRDJCdFk0eDF4QU1QX3JJOXFGdlFPSmdoYTkzei0tZg?oc=5",
+      "publisher": "베리타스알파",
+      "publisherUrl": "https://www.veritas-a.com",
+      "official": false,
+      "publishedAt": "2026-12-29T19:43+09:00",
+      "tags": [
+        "대입",
+        "의약학"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "90f052976a9f",
+      "title": "고교학점제 흔드는 '권장 과목'…서울교육청, 대입제도 손질 촉구",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvQzlPeE93WUozcmVMbFVZOEVmV2V4X3pIWl9aeWlid2w4b0sxMS1SNC0tVE5pRzNKQWs0WGdtVFV4QmJzZExmN3EtWks3SFVpVTNXZnQ4OXFaZzAzN05QR1JnT3E2OFozSXlDMGkwT1JDdUU?oc=5",
+      "publisher": "동방일보",
+      "publisherUrl": "https://www.dongbangilbo.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-29T15:59+09:00",
+      "tags": [
+        "대입",
+        "고교학점제"
+      ],
+      "stages": [
+        "university",
+        "high"
+      ],
+      "regions": [
+        "seoul"
+      ],
+      "places": [
+        "서울"
+      ]
+    },
+    {
+      "id": "6f3b79712a59",
+      "title": "인천경찰청, 수능 부정행위 관련 수험생 2명 수사",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50MXdzdjd4VkFGNjhINWpGVmNzLVdxekRfRFkxM0FIaGE0UUl2UGI5SFRVN2RFLXhSd0JuVnh5eVBSbEMtMFVrZzh3V2cydmRXZ2Z0MnpweFRuY3fSAWBBVV95cUxNOGFHMGEyTHdFNUN6MnJ6MER0djgxSVctU1FjNXNtblo1clU0ZHp0NkpYUUZ4Z3c3QVJnWUxjaDVHUXMwZ09OT3VmeDVDeGZYNmRLbW5rMmZxcVc3Vjd0VU0?oc=5",
+      "publisher": "연합뉴스",
+      "publisherUrl": "https://www.yna.co.kr",
+      "official": false,
+      "publishedAt": "2026-12-29T14:00+09:00",
+      "tags": [
+        "수능"
+      ],
+      "stages": [
+        "university"
+      ],
+      "regions": [
+        "other"
+      ],
+      "places": []
+    },
+    {
       "id": "aac2c752e483",
       "title": "교육부, 고교학점제지원과 없애고 수업평가혁신과 신설",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RVjBTcTJBT2JYNS1tZEdwRl9rdm1hUTVoeUZ3SE9OX3RzeEpqcnJXZ1F1RGE1M3dBWkwxUjhScWZmWmdCaW93WXViZDZDZVlnQ1FpWFE5c1ZwYlNEQ3l3RnFlWm1LVUFVUF9uag?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ITmJDOEpzdml1QnpEeDBzbWM2UzN5Z0pnM3h1LWM3Qkx2eHZIdGVENHJIQkRqeTMxQ21DMkw4Q2VBQ1YtY2kyNFlQMFpKNndLcl9reQ?oc=5",
       "publisher": "이투데이",
       "publisherUrl": "https://www.etoday.co.kr",
       "official": false,
@@ -15,6 +148,23 @@
       ],
       "stages": [
         "high"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "065eb7747cbe",
+      "title": "학생부에 '국회' 써도 되나…엇갈린 기재 안내에 대입 불이익 우려",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yUUlGRVUwUEE2Q1RTS0lPRXJJc3dIUTRQcVpQVFVBNThBeE9jNnZKQV9yZHdCNHE5XzJZNVI0WlJ1a0Q3WEVmVjVEN1BnOWcxellfak9fWVhXUjJVUDVBWDRDWktndw?oc=5",
+      "publisher": "교육을 비추다",
+      "publisherUrl": "https://www.kyobit.com",
+      "official": false,
+      "publishedAt": "2026-12-29T10:00+09:00",
+      "tags": [
+        "대입"
+      ],
+      "stages": [
+        "university"
       ],
       "regions": [],
       "places": []
@@ -97,28 +247,6 @@
       ],
       "regions": [],
       "places": []
-    },
-    {
-      "id": "66593c9c1134",
-      "title": "[단독][2027수시] 전국 8개 의대 수시 최초합 미등록 134명(29.4%) ‘축소’.. 서울권 ‘감소’ 지방권 ‘증가’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WeFRKRW1KUUplZW4xdlR3Y3RXUzI5TEZhaXk1TWFjYVNmVmVoLTVid1NkQUhsTllhVVNxV0FIU1c1NHJmVmtMWS1uQzdLR2NzT0NEaXMtNHpCaGVUN1BOUHBhZmduRGt3akJoRQ?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-28T18:25+09:00",
-      "tags": [
-        "대입",
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "seoul"
-      ],
-      "places": [
-        "서울"
-      ]
     },
     {
       "id": "47c5dec5648a",
@@ -294,23 +422,6 @@
       ],
       "stages": [
         "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "c7152f27581d",
-      "title": "평가원, 합숙출제 안 한 직원에도 ‘보상수당’…7년간 22억",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPcTZTU0lqT09LT1Q3VV9kdVUzUm9Ia2dhZUJkX3Nzdm0zRDhZZjFhMzkyLU5QdkthY1FRWTR4WkRXT01oX211MzJ4TkpkVnpSM3FNaA?oc=5",
-      "publisher": "JTBC",
-      "publisherUrl": "https://news.jtbc.co.kr",
-      "official": false,
-      "publishedAt": "2026-12-27T14:28+09:00",
-      "tags": [
-        "수능"
-      ],
-      "stages": [
-        "university"
       ],
       "regions": [],
       "places": []
@@ -603,23 +714,6 @@
       "places": []
     },
     {
-      "id": "f4bbbdba496b",
-      "title": "[단독] ‘주요22개대 최초’ 동국대 2027대입 평가기준 선공개.. 교과전형 “서류평가 영향력 90% 이상”",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WWWxYREw3T29MY0pvcS0xaG9LdTZfVHd5UXZINV9RYlNiWlBfai1HeWhDNXlISUZWODBYQVl1YU9Va1NHa0wxdkN2RU1RMHBtbE45ZUZabmtEd3gzVXlfdmJTVEN1QmtrSzRvaA?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-24T21:14+09:00",
-      "tags": [
-        "대입"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
       "id": "fe626434d2a1",
       "title": "서울대 ‘고1, 2 대상’ 온라인 학부모 설명회.. 25일 ‘2022교육과정과 2028대입 안내’",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZE1HdGJtVFpFSmFEcmRsMUNYX3NHUnZiOUdVcjBnU01WUFd3TE9PUDBCeW5QTUkySlhGR0RnTE84RzREdURpblhGTnVLT3FKRzdSN3hjbzI1aHhnMms5MEtVQm8ydGVpY2d3ZQ?oc=5",
@@ -639,23 +733,6 @@
       "places": [
         "서울"
       ]
-    },
-    {
-      "id": "8fc46204e3a0",
-      "title": "[필독서 따라잡기/대입논술출전] 기울어진 문해력 ‘2025학년 한양대 논술우수자전형 인문계열 오후 1번’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EVks4Q1IwLWdCV3draTdMTXJpNkFWaE05bThIYTVmbjNOX1YtZU9teWVyTEl6a0k5UEFyMHlYS01yTHRneUZiNU9aOEg3UThlc3BDREZGbmtaWXdHRDRJbDNheHBkZVNKWk05eg?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-24T21:14+09:00",
-      "tags": [
-        "대입"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
     },
     {
       "id": "eccdf3f10871",
@@ -692,24 +769,6 @@
       "places": []
     },
     {
-      "id": "a179776aed9a",
-      "title": "[단독] [2028전형계획] 약대 37개교 1761명 .. 수시 64.3% '확대’ 학종 537명 ‘최대’ 서류형/면접형 등 전형다각화 ‘주목’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uSHlRMjJ0bURRQUdTS25jZmRnMGdrSDJrQnhIMXQyTnpNc1NwZVJfOTlNTktKUV8yU0hQUmF5RDZ2b0FNYjBTZkRjek9tVkZ1cExkWi1Bb3NKd2RBU2hhdE9LaHBvWTZud0gtcw?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-24T21:14+09:00",
-      "tags": [
-        "대입",
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
       "id": "1ff56c245013",
       "title": "경기대, 경기도 4년제 대학 최초 고교-대학 연계 ‘이중학점제’ 도입.. 수원교육지원청과 디지털/AI 기반 이중학점 업무협약 체결",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEWXVEeGNtU2N5dkw4enJaNW83aXJWcGhiNnZLbi14TXp3NDd2amZNWEpocHR0SFVnYXBrWUV4RHFOSHdIWi0xTUF5aEduV1Vwajg5R2xheXlFM1V2UkE2ZDlNVll2NVppYkNQRQ?oc=5",
@@ -732,19 +791,18 @@
       ]
     },
     {
-      "id": "523ae19d3ac1",
-      "title": "[단독][2027정시] ‘지방학생 의대문호’ 18개교 258명 ‘14명 확대’.. 지역의사제 합격선 ‘촉각’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qb1huTVhHU0ppT3Etajg2UlFVNnZyS3psM01KUjV4S2xJWUFuTXozTmgzM1o0YXU5YWVXREd0X0JrYklJcXc1NE54VTZsUmtvY3dPMi14WjNGM3FWX0hHOXdwVDdrbC14NTUxYg?oc=5",
+      "id": "b84af728ec0a",
+      "title": "‘구멍난 평준화’ 2026진성고 신입생 단 90명 ‘대규모 미달’.. ‘행정편의 졸속 강행 2년째 미달’",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qYnZFZGZveEE5cUttTmFoSF9sanppbGg5TDd2UE5KaGJuX3paUF9mQkRxNGNaLS1GUVFnYmNST1djcURYZ2x4T0tnVVR1YXNKeTg0OWY0clVCTXBpZlFHWmhuYy0zTjhwekdYZA?oc=5",
       "publisher": "베리타스알파",
       "publisherUrl": "https://www.veritas-a.com",
       "official": false,
       "publishedAt": "2026-12-24T21:14+09:00",
       "tags": [
-        "대입",
-        "의약학"
+        "고입"
       ],
       "stages": [
-        "university"
+        "middle"
       ],
       "regions": [],
       "places": []
@@ -770,92 +828,15 @@
       "places": []
     },
     {
-      "id": "c83aa9d8a446",
-      "title": "[단독] [2026추가모집] 의약계열 35명 최종 경쟁률 233.2대1 ‘하락’.. 의대 ‘상승’ 약치한수 ‘하락’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03TS1LV09YN3JoZWVoZmlBRVJLZTgxRHpBRldEVVMzY3cxYnNEbENpbEZpYjZid3VRZWZvenlZSmpmWFVvN3hPNDdJQmxiQWRnY2pSbGJ4N0t4NXFzeFpfZjVVVGtoNWluTVY1WQ?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-24T21:14+09:00",
+      "id": "853a90765e5d",
+      "title": "'고교학점제로 몽골 문화 탐구'…특수외국어 학습 기회 넓힌다",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNmk1ZXd2OEdpTlZTUDB4a1ZKMWNQQUk0NlBubmp1NGR5Z3JQY0FSNnVQV2lRb0xCM1F6ZGFsc2h3REVSZEQ5ejhhQ0JvY3ZtNWJaNlkzMElTRHl0eEdxUEpYRk1YTzJiREdqVzk5Zy1PWVl1UGxVLXRCalZpQXhqSWtCenVGVlBCTWxjLVFkTQ?oc=5",
+      "publisher": "대한민국 정책브리핑",
+      "publisherUrl": "https://www.korea.kr",
+      "official": true,
+      "publishedAt": "2026-12-23T16:27+09:00",
       "tags": [
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "bdd0e613ed2b",
-      "title": "[단독] [2027정시] ‘숨은 로또’ 의약계열 농어촌전형 '10개교 40명'.. '빅5' 서울대 연대 등 의대 '6개교 10명'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44blJiUUlFUGFsNTdpN0QyanlZTzFsdS1CMV9vT1FDTXJhM3l3ZjdhbFYwYVF4MlVVN1VQeWRHV28wXy1LOF9neW1aejlaRzFOUWlHZkFrZlNKWnBMTUlGbFRUYjVjUEVIMWZ2Uw?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-24T21:14+09:00",
-      "tags": [
-        "대입",
-        "의약학"
-      ],
-      "stages": [
-        "university"
-      ],
-      "regions": [
-        "seoul"
-      ],
-      "places": [
-        "서울"
-      ]
-    },
-    {
-      "id": "b6d8be095d6a",
-      "title": "[단독] 동아대 2025입결 정시 수능 국수영탐 평균등급 70%컷 의예 지역인재1.25등급 일반학생1.38등급 ‘증원에도 합격선 유지’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GeE01eWRyOWxfRnBCSk9HQ1VWXzh4Zmd4MjExMDN4Z1lQLTlmUTVDZ3VlT1doRnNUaGl1S0prVDNubHE1Q2hnOFMzX0FQMnBJeG9QZDg1eVh5cnJaTHNqTHNDSG5YTnAxcFNueQ?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-24T21:14+09:00",
-      "tags": [
-        "수능",
-        "대입",
-        "지역인재",
-        "내신"
-      ],
-      "stages": [
-        "university",
-        "high"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "b84af728ec0a",
-      "title": "‘구멍난 평준화’ 2026진성고 신입생 단 90명 ‘대규모 미달’.. ‘행정편의 졸속 강행 2년째 미달’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qYnZFZGZveEE5cUttTmFoSF9sanppbGg5TDd2UE5KaGJuX3paUF9mQkRxNGNaLS1GUVFnYmNST1djcURYZ2x4T0tnVVR1YXNKeTg0OWY0clVCTXBpZlFHWmhuYy0zTjhwekdYZA?oc=5",
-      "publisher": "베리타스알파",
-      "publisherUrl": "https://www.veritas-a.com",
-      "official": false,
-      "publishedAt": "2026-12-24T21:14+09:00",
-      "tags": [
-        "고입"
-      ],
-      "stages": [
-        "middle"
-      ],
-      "regions": [],
-      "places": []
-    },
-    {
-      "id": "d9de9cfc744e",
-      "title": "[2028 대학별 분석②] 서강대·성균관대·한양대, 고3만 쓰는 전형 늘었다…교과도 내신 숫자만으론 부족",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYbUNTa3lmdEtfUGpST2Q3dk05amJKLXBPSFBXOHVkX0lyTFVLZFp4VmlHRGh2YTRxaHdxd3BPcUZZYklWMWxDcmZicFo5RWUwaDJzVXJuMDJHOHNkckFIZFNhLUU1dw?oc=5",
-      "publisher": "교육을 비추다",
-      "publisherUrl": "https://www.kyobit.com",
-      "official": false,
-      "publishedAt": "2026-12-24T17:30+09:00",
-      "tags": [
-        "내신"
+        "고교학점제"
       ],
       "stages": [
         "high"
@@ -1018,6 +999,23 @@
       ],
       "stages": [
         "university"
+      ],
+      "regions": [],
+      "places": []
+    },
+    {
+      "id": "b0f315acd8db",
+      "title": "스마트 안경을 이용한 내신평가 부정행위, 전수조사 결과는?",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU2MxWnNKSW5KT0ZYWXp3bm1pSTIxOW5MYWlmSjhUOE9DN3JWdmdWZHU2Smk4N3VUTlcxcWNTRkt6Y1JvVnlLNjJkSTlKQzVQaG1VMmJLRzVKY1JkR1ZKZjhTTV9qUmZmbkd6WUxpVGVQNXNDcDZSWmJvbk1PVGgtU3VB?oc=5",
+      "publisher": "대한민국 정책브리핑",
+      "publisherUrl": "https://www.korea.kr",
+      "official": true,
+      "publishedAt": "2026-12-04T21:47+09:00",
+      "tags": [
+        "내신"
+      ],
+      "stages": [
+        "high"
       ],
       "regions": [],
       "places": []
