@@ -108,7 +108,7 @@ export function buildStops(p: Profile, allRules: Rule[]): Stop[] {
   push({
     key: "high-apply",
     year: Y + 15,
-    month: 11,
+    month: 12,
     title: "고등학교 원서",
     big: true,
     fork: true,
@@ -157,14 +157,18 @@ export function buildStops(p: Profile, allRules: Rule[]): Stop[] {
   });
 
   const integrated = R("csat-integrated-2028");
+  const review2032 = R("reform-2032-under-review");
   push({
     key: "csat",
     year: Y + 18,
     month: 11,
     title: `${admissionYear(Y)}학년도 수능`,
     big: true,
-    text: integrated ? "선택과목 없는 통합형 수능을 치러요." : "마지막 선택형 수능이에요. 재수하면 시험 체제가 바뀌어요.",
-    rules: [integrated, R("csat-selective-2022-2027"), R("retake-risk-2008")],
+    text: integrated ? review2032
+        ? "지금 확정된 제도로는 선택과목 없는 통합형 수능이에요."
+        : "선택과목 없는 통합형 수능을 치러요." : "마지막 선택형 수능이에요. 재수하면 시험 체제가 바뀌어요.",
+    rules: [integrated, review2032, R("csat-selective-2022-2027"), R("retake-risk-2008")],
+    alert: review2032 ? "2032학년도부터 바뀔 수 있어요 · 2027년 3월 말 발표 예정" : undefined,
   });
 
   push({

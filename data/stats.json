@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-11-18",
+  "lastReviewed": "2027-01-03",
   "hsCompetition": {
     "title": "고교 유형별 평균 경쟁률",
     "unit": "대 1",
@@ -38,7 +38,8 @@
           { "year": 2023, "value": 1.24, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] },
           { "year": 2024, "value": 1.41, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] },
           { "year": 2025, "value": 1.47, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] },
-          { "year": 2026, "value": 1.54, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] }
+          { "year": 2026, "value": 1.54, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] },
+          { "year": 2027, "value": 1.47, "status": "needs_verification", "sources": ["veritas-2027-special"], "note": "베리타스알파가 보도한 외고 28곳(5,522명 모집, 7,747명 지원)과 국제고 8곳(1,172명 모집, 2,122명 지원)을 합쳐 계산한 값이에요." }
         ]
       },
       {
@@ -48,7 +49,8 @@
         "apply": "중3 12월",
         "points": [
           { "year": 2025, "value": 1.82, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] },
-          { "year": 2026, "value": 1.63, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] }
+          { "year": 2026, "value": 1.63, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] },
+          { "year": 2027, "value": 1.41, "status": "confirmed", "sources": ["eduplus-2027-jasa", "veritas-2027-special"] }
         ]
       },
       {
@@ -58,16 +60,17 @@
         "apply": "중3 12월",
         "points": [
           { "year": 2025, "value": 1.21, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] },
-          { "year": 2026, "value": 1.09, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] }
+          { "year": 2026, "value": 1.09, "status": "confirmed", "sources": ["etoday-2026-hs-apply"] },
+          { "year": 2027, "value": 0.99, "status": "confirmed", "sources": ["eduplus-2027-jasa"] }
         ]
       }
     ],
     "takeaways": [
-      { "text": "외고·국제고는 2022학년도 1.06대 1에서 2026학년도 1.54대 1로 5년 연속 올랐어요.", "sources": ["etoday-2026-hs-apply"] },
-      { "text": "자사고 지원자는 2026학년도에 전년보다 10.1% 줄었어요. 종로학원은 내신 5등급제 부담을 이유로 꼽았어요.", "sources": ["etoday-2026-hs-apply"] },
+      { "text": "2022학년도부터 계속 오르던 외고·국제고 경쟁률이 2027학년도에 처음 꺾였어요. 외고는 1.47대 1에서 1.4대 1, 국제고는 1.87대 1에서 1.81대 1로 내려갔어요.", "sources": ["veritas-2027-special", "etoday-2026-hs-apply"] },
+      { "text": "2027학년도 자사고 지원자는 11,341명으로 전년보다 11.3% 줄었어요. 지역단위 자사고는 평균 0.99대 1로, 모집인원보다 지원자가 적었어요.", "sources": ["eduplus-2027-jasa"] },
       { "text": "2027학년도 과학고 지원자는 6,282명으로 최근 11년 중 가장 많았지만, 부천과고·분당중앙과고 신설로 모집인원도 늘어 경쟁률은 3.38대 1이었어요.", "sources": ["fnnews-2027-science-hs"] }
     ],
-    "pending": "2027학년도 외고·국제고·자사고 경쟁률은 12월 원서 접수가 끝나면 추가해요."
+    "pending": "2027학년도 외고·국제고 값은 다른 매체가 보도한 모집·지원 인원으로 계산했어요."
   },
   "susiJeongsi": {
     "title": "대입 수시·정시 모집 비율",
