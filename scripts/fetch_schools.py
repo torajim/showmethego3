@@ -21,6 +21,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -36,6 +37,9 @@ LEVELS = {"03": "middle", "04": "high"}
 # apiType: 0 학교기본정보, 09 학년별·학급별 학생수(교원 1인당 학생수 포함),
 #          10 전·출입 및 학업중단, 56 동아리 활동 현황
 TYPES = ("0", "09", "10", "56")
+
+# 요청 방식: POST가 거절되면 GET으로 한 번 더 시도하고, 성공한 방식을 계속 쓴다.
+METHODS = ["POST", "GET"]
 
 # 학교알리미 시도시군구코드.xlsx (2026년 화성시 4개 구 반영)
 AREAS: dict[str, dict[str, str]] = {
@@ -83,23 +87,71 @@ def num(v) -> float | None:
     return int(f) if f.is_integer() else f
 
 
+class Rejected(RuntimeError):
+    """서버가 요청을 거절함(HTTP 4xx). 기다렸다 다시 보내도 같은 답이므로 재시도하지 않는다."""
+
+
+def mask(text: str, key: str) -> str:
+    """기록에 인증키가 남지 않도록 가린다."""
+    for k in {key, urllib.parse.quote(key, safe=""), urllib.parse.quote_plus(key)}:
+        if k:
+            text = text.replace(k, "***")
+    return text
+
+
+def reason(e: urllib.error.HTTPError, key: str) -> str:
+    """거절 응답 본문에서 사람이 읽을 이유만 짧게 꺼낸다."""
+    try:
+        body = e.read(4000).decode("utf-8", "replace")
+    except Exception:  # noqa: BLE001 - 본문을 못 읽어도 상태 코드는 남긴다
+        body = ""
+    body = re.sub(r"(?is)<(script|style).*?</\1>|<[^>]+>", " ", body)
+    return mask(re.sub(r"\s+", " ", body).strip(), key)[:300] or "응답 본문 없음"
+
+
+def send(method: str, params: dict) -> dict:
+    query = urllib.parse.urlencode(params)
+    url, body = (API, query.encode()) if method == "POST" else (f"{API}?{query}", None)
+    req = urllib.request.Request(url, data=body, headers={"User-Agent": "showmethego3-bot"}, method=method)
+    with urllib.request.urlopen(req, timeout=30) as res:
+        return json.loads(res.read().decode("utf-8"))
+
+
+def request(key: str, params: dict) -> dict:
+    """METHODS 순서대로 보내고, 통한 방식을 맨 앞으로 옮긴다. 모두 거절되면 이유를 모아 알린다."""
+    refused = []
+    for method in list(METHODS):
+        try:
+            data = send(method, params)
+        except urllib.error.HTTPError as e:
+            if not 400 <= e.code < 500 or e.code in (408, 429):
+                raise
+            refused.append(f"{method} HTTP {e.code} ({reason(e, key)})")
+            continue
+        if METHODS[0] != method:
+            METHODS.remove(method)
+            METHODS.insert(0, method)
+            print(f"요청 방식을 {method}로 바꿔 계속합니다: {'; '.join(refused)}", file=sys.stderr)
+        return data
+    raise Rejected("; ".join(refused))
+
+
 def call(key: str, api_type: str, sido: str, sgg: str, level: str, year: int) -> list[dict]:
-    body = urllib.parse.urlencode(
-        {"apiKey": key, "apiType": api_type, "pbanYr": year, "sidoCode": sido, "sggCode": sgg, "schulKndCode": level}
-    ).encode()
-    req = urllib.request.Request(API, data=body, headers={"User-Agent": "showmethego3-bot"})
+    where = f"{api_type}/{sgg}/{level}"
+    params = {"apiKey": key, "apiType": api_type, "pbanYr": year, "sidoCode": sido, "sggCode": sgg, "schulKndCode": level}
     last: Exception | None = None
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=30) as res:
-                data = json.loads(res.read().decode("utf-8"))
+            data = request(key, params)
             if data.get("resultCode") != "success":
-                raise RuntimeError(f"{api_type}/{sgg}/{level}: {data.get('resultMsg')}")
+                raise RuntimeError(str(data.get("resultMsg")))
             return data.get("list") or []
+        except Rejected as e:
+            raise Rejected(f"{where}: {e}") from None
         except Exception as e:  # noqa: BLE001 - 네트워크·응답 오류 모두 재시도
             last = e
             time.sleep(2 * (attempt + 1))
-    raise RuntimeError(str(last))
+    raise RuntimeError(mask(f"{where}: {last}", key))
 
 
 def merge(region: str, area: str, level: str, rows: dict[str, list[dict]]) -> list[dict]:
@@ -153,6 +205,11 @@ def collect(key: str, year: int, pause: float = 0.15) -> list[dict]:
     return schools
 
 
+def complete(schools: list[dict]) -> bool:
+    """새 학년도 초에는 학교 이름만 있고 학생 수는 아직 비어 있을 수 있어, 그런 해는 쓰지 않는다."""
+    return len(schools) > 500 and sum(s["students"] is not None for s in schools) >= len(schools) * 0.8
+
+
 def main(argv: list[str]) -> int:
     key = os.environ.get("SCHOOLINFO_API_KEY", "").strip()
     if not key:
@@ -170,10 +227,12 @@ def main(argv: list[str]) -> int:
         except RuntimeError as e:
             print(f"{year}년 공시 수집 실패: {e}", file=sys.stderr)
             schools = []
-        if len(schools) > 500:
+        if complete(schools):
             break
-    if len(schools) <= 500:
-        print("학교 수집 결과가 너무 적어 기존 파일을 유지합니다.", file=sys.stderr)
+        if schools:
+            print(f"{year}년 공시가 아직 덜 채워져 있습니다(학교 {len(schools)}곳).", file=sys.stderr)
+    if not complete(schools):
+        print("학교 수집 결과가 부족해 기존 파일을 유지합니다.", file=sys.stderr)
         return 1
     doc = {
         "fetchedAt": now.isoformat(timespec="seconds"),

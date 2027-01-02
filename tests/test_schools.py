@@ -1,6 +1,10 @@
+import io
+import json
 import sys
 import unittest
+import urllib.error
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
@@ -54,6 +58,59 @@ class SchoolsTest(unittest.TestCase):
             self.assertEqual(fs.main([]), 0)  # 로컬에서는 조용히 건너뜀
             os.environ["GITHUB_ACTIONS"] = "true"
             self.assertEqual(fs.main([]), 1)  # Actions에서는 실패로 표시
+
+    def call(self, responses):
+        """responses: 요청을 받아 dict(정상 응답)나 (상태 코드, 본문)을 돌려주는 함수. 보낸 요청 목록도 함께 준다."""
+        sent = []
+
+        def fake(req, timeout=None):
+            sent.append(req)
+            r = responses(req)
+            if isinstance(r, tuple):
+                raise urllib.error.HTTPError(req.full_url, r[0], "Bad Request", {}, io.BytesIO(r[1].encode()))
+            return io.BytesIO(json.dumps(r).encode())
+
+        err = io.StringIO()
+        with mock.patch.object(fs, "METHODS", ["POST", "GET"]), mock.patch.object(fs.time, "sleep"), \
+                mock.patch.object(fs.urllib.request, "urlopen", fake), mock.patch.object(sys, "stderr", err):
+            try:
+                out = [fs.call("k+e/y", "0", "11", "11110", "03", 2026) for _ in range(2)]
+            except RuntimeError as e:
+                out = e
+        return out, sent, err.getvalue()
+
+    def test_call_falls_back_to_get(self):
+        ok = {"resultCode": "success", "list": [{"SCHUL_CODE": "S1"}]}
+        out, sent, err = self.call(lambda q: (400, "POST 안 됨") if q.get_method() == "POST" else ok)
+        self.assertEqual(out, [ok["list"]] * 2)
+        self.assertEqual([q.get_method() for q in sent], ["POST", "GET", "GET"])
+        self.assertIn("POST 안 됨", err)
+
+    def test_call_reports_reason_without_key(self):
+        out, sent, _ = self.call(lambda q: (400, "<h1>인증키 오류</h1> k+e/y k%2Be%2Fy"))
+        self.assertIsInstance(out, fs.Rejected)
+        self.assertIn("인증키 오류", str(out))
+        self.assertNotIn("k+e/y", str(out))
+        self.assertNotIn("k%2Be%2Fy", str(out))
+        self.assertEqual(len(sent), 2)  # 거절은 기다렸다 재시도하지 않음
+
+    def test_call_retries_server_error(self):
+        out, sent, _ = self.call(lambda q: (503, "점검 중"))
+        self.assertIsInstance(out, RuntimeError)
+        self.assertEqual(len(sent), 3)
+
+    def test_main_skips_half_empty_year(self):
+        import os
+        import tempfile
+        rows = lambda n: [{"students": n, "name": str(i)} for i in range(600)]  # noqa: E731
+        with tempfile.TemporaryDirectory() as d, \
+                mock.patch.dict(os.environ, {"SCHOOLINFO_API_KEY": "k"}), \
+                mock.patch.object(fs, "ROOT", Path(d)), mock.patch.object(fs, "OUT", Path(d) / "s.json"), \
+                mock.patch.object(fs, "collect", lambda key, year: rows(None if year == fs.datetime.now(fs.KST).year else 10)):
+            self.assertEqual(fs.main([]), 0)
+            doc = json.loads((Path(d) / "s.json").read_text())
+            self.assertEqual(doc["pbanYear"], fs.datetime.now(fs.KST).year - 1)
+            self.assertEqual(doc["schools"][0]["students"], 10)
 
 
 if __name__ == "__main__":
