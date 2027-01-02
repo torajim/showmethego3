@@ -53,6 +53,14 @@ describe("buildStops", () => {
     expect(csat.rules.map((r) => r.id)).toEqual(["csat-selective-2022-2027", "retake-risk-2008"]);
   });
 
+  it("2013년생부터는 대입 개편 논의 안내가 붙고 2012년생은 붙지 않는다", () => {
+    const csat = (y: number) => buildStops(seoul(y), rules).find((s) => s.key === "csat")!;
+    expect(csat(2013).rules.map((r) => r.id)).toContain("reform-2032-under-review");
+    expect(csat(2013).alert).toContain("2032학년도");
+    expect(csat(2012).rules.map((r) => r.id)).toEqual(["csat-integrated-2028"]);
+    expect(csat(2012).alert).toBeUndefined();
+  });
+
   it("역은 시간순이고 현재 위치는 아직 오지 않은 첫 역 앞이다", () => {
     const stops = buildStops(gg(2012), rules);
     const idx = stops.map((s) => s.year * 12 + s.month);

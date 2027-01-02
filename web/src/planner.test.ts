@@ -105,7 +105,7 @@ describe("D-day 타임라인", () => {
     const stops = buildStops(p(2012), rules);
     const apply = stops.find((s) => s.key === "high-apply")!;
     const c = countdown(apply, stopDate(apply), { year: 2026, month: 11 }, new Date(2026, 10, 18));
-    expect(c).toMatchObject({ label: "1년", exact: false, passed: false });
+    expect(c).toMatchObject({ label: "1년 1개월", exact: false, passed: false });
   });
   it("초6이 될 아이는 중학교 배정 원서 역이 있다", () => {
     const s = buildStops(p(2015), rules).find((x) => x.key === "middle-apply")!;

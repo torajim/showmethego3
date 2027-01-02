@@ -289,7 +289,7 @@ function Hero({
       <div className="countdown num">
         <div>
           <small>고입 원서까지</small>
-          <b>{formatRemaining(now, { year: Y + 15, month: 11 })}</b>
+          <b>{formatRemaining(now, { year: Y + 15, month: 12 })}</b>
         </div>
         <div>
           <small>수능까지</small>
@@ -394,6 +394,7 @@ function NextStop({ s, c, onOpen }: { s: Stop; c: Countdown; onOpen: () => void 
 
 const CATEGORY_ICON: Record<string, string> = {
   수능: "수능",
+  "대입 개편": "개편",
   내신: "내신",
   고교학점제: "학점",
   교육과정: "과정",

@@ -10,7 +10,7 @@
       "regions": ["KR"],
       "status": "confirmed",
       "sources": [],
-      "note": "초·중등교육법 제13조(취학 의무) 기준. 개별 출처는 4단계에서 법령 링크로 보강 예정."
+      "note": "초·중등교육법 제13조(취학 의무) 기준입니다."
     },
     {
       "id": "csat-selective-2022-2027",
@@ -33,7 +33,19 @@
       "regions": ["KR"],
       "status": "confirmed",
       "sources": ["moe-2028-reform"],
-      "note": "2013년생 이후에는 추가 개편 가능성이 있어 매년 재확인이 필요합니다."
+      "note": "2013년생부터는 다시 바뀔 수 있어요. '2032학년도부터 대입이 다시 바뀔 수 있어요' 항목을 함께 보세요."
+    },
+    {
+      "id": "reform-2032-under-review",
+      "stage": "university",
+      "category": "대입 개편",
+      "title": "2032학년도부터 대입이 다시 바뀔 수 있어요",
+      "summary": "국가교육위원회가 수능·내신 절대평가, 서·논술형 문항, 수시·정시 통합 같은 방안을 논의하고 있습니다. 2026년 12월 28일 공개한 국가교육발전계획 시안에서는 대입 개편안이 빠졌고, 2027년 1월 공론화를 거쳐 3월 말 최종안에 담을 방침입니다. 바뀐다면 이르면 2013년생(2032학년도 대입)부터 적용될 수 있다고 보도됐습니다.",
+      "appliesTo": { "birthYearFrom": 2013, "birthYearTo": 2020 },
+      "regions": ["KR"],
+      "status": "needs_verification",
+      "sources": ["news1-2032-reform", "etoday-ne-plan-draft"],
+      "note": "아직 확정된 내용이 없습니다. 이 사이트의 수능·내신 설명은 지금 확정된 제도 기준이며, 2027년 3월 말 발표를 보고 고칠 예정입니다."
     },
     {
       "id": "retake-risk-2008",
@@ -148,7 +160,7 @@
       "regions": ["KR"],
       "status": "needs_verification",
       "sources": ["special-hs-retained-2024"],
-      "note": "2025년 이후 정부의 고교 체제 정책 변화 여부를 아직 확인하지 못했습니다. 공개 전 교육부 자료로 재확인 필요."
+      "note": "2025년 이후 고교 체제 정책이 바뀌었는지는 아직 확인하지 못했습니다. 지원 전에 교육부와 학교 발표를 확인하세요."
     },
     {
       "id": "seoul-hs-absolute-grade",
@@ -166,12 +178,12 @@
       "stage": "high",
       "category": "고입",
       "title": "서울 후기 일반고 단계별 추첨 배정",
-      "summary": "서울 후기 일반고는 1단계(서울 전체 학교 중 지망, 정원 일부), 2단계(거주지 학교군 내 지망), 3단계(통합학교군 내 통학 편의 고려)의 단계별 추첨으로 배정됩니다. 원하는 학교가 있다면 1·2단계 지망 전략이 중요합니다.",
+      "summary": "서울 후기 일반고는 1단계(서울 전체에서 2곳 지망, 학교 정원의 20%·중부학교군은 60%), 2단계(거주지 일반학교군에서 2곳 지망, 정원의 40%), 3단계(남은 학생을 통합학교군 안에서 통학 편의를 고려해 배정)의 단계별 추첨으로 배정됩니다. 원하는 학교가 있다면 1·2단계 지망 전략이 중요합니다.",
       "appliesTo": { "birthYearFrom": 2008, "birthYearTo": 2020 },
       "regions": ["seoul"],
-      "status": "needs_verification",
-      "sources": ["sen-admission-board"],
-      "note": "단계별 정원 비율(예: 1단계 20%, 2단계 40%)은 2027학년도 전형요강 원문으로 확인 후 수치를 넣을 예정."
+      "status": "confirmed",
+      "sources": ["sen-jinhak-hugi", "kyobit-2027-seoul", "sen-admission-board"],
+      "note": "비율은 2027학년도 기준입니다. 이후 학년도는 매년 3월 말 무렵 나오는 고입 기본계획으로 다시 확인하세요."
     },
     {
       "id": "gyeonggi-equalized-hs",
@@ -189,11 +201,11 @@
       "stage": "middle",
       "category": "고입",
       "title": "경기 고입: 중1 2학기 내신부터 반영 (2027학년도~)",
-      "summary": "경기도는 2027학년도 고입부터 중학교 1학년 2학기 내신을 고입 전형에 반영합니다. 중1 때부터 성적이 고입에 쓰인다는 뜻입니다.",
+      "summary": "경기도는 2027학년도 고입부터 중학교 1학년 2학기 내신을 고입 전형에 반영합니다. 일반고 내신 200점 가운데 일반교과가 120점이고, 중1 2학기 12점, 중2 48점, 중3 60점으로 나뉩니다. 중1 성적도 쓰이지만 비중은 학년이 올라갈수록 커집니다.",
       "appliesTo": { "birthYearFrom": 2011, "birthYearTo": 2020 },
       "regions": ["gyeonggi"],
       "status": "confirmed",
-      "sources": ["goe-2027-hs-assignment"]
+      "sources": ["mt-2027-goe", "kyobit-2027-grades"]
     },
     {
       "id": "gyeonggi-non-equalized",
@@ -203,9 +215,9 @@
       "summary": "평준화 학군이 아닌 경기 지역의 일반고는 학교별로 중학교 내신 등을 기준으로 선발합니다. 지원하는 학교에 따라 합격선이 다르므로 중학교 내신 관리가 곧 고입 전략입니다.",
       "appliesTo": { "birthYearFrom": 2008, "birthYearTo": 2020 },
       "regions": ["gyeonggi"],
-      "status": "needs_verification",
-      "sources": ["goe-satp"],
-      "note": "비평준화 지역 목록과 선발 기준 세부는 2027학년도 경기도 고입 기본계획 원문으로 확인 필요."
+      "status": "confirmed",
+      "sources": ["goe-2027-plan", "goe-satp"],
+      "note": "학교별 세부 기준은 학교마다 다르므로 지원할 학교의 입학전형요항을 확인하세요."
     },
     {
       "id": "middle-school-assignment",
@@ -217,7 +229,7 @@
       "regions": ["seoul", "gyeonggi"],
       "status": "needs_verification",
       "sources": ["sen-admission-board", "goe-satp"],
-      "note": "학교군 목록, 배정 기준일, 근거리 지정 요건은 교육지원청별 원문으로 확인 후 지역별 데이터로 분리 예정."
+      "note": "학교군, 배정 기준일, 근거리 지정 요건은 교육지원청마다 다르므로 관할 교육지원청 안내를 확인하세요."
     }
   ]
 }

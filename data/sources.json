@@ -278,6 +278,87 @@
       "url": "https://star.moe.go.kr",
       "official": true,
       "accessed": "2026-11-19"
+    },
+    {
+      "id": "sen-jinhak-hugi",
+      "title": "고등학교 입학 안내: 후기고등학교 전형 (2027학년도)",
+      "publisher": "서울진로진학정보센터(서울특별시교육청)",
+      "date": null,
+      "url": "https://jinhak.sen.go.kr/subList/20000000422",
+      "official": true,
+      "accessed": "2027-01-03"
+    },
+    {
+      "id": "kyobit-2027-seoul",
+      "title": "서울 고입, 3자녀 가정 둘째부터 형제자매와 같은 고교 배정 (2027학년도 단계별 비율·일정)",
+      "publisher": "교육을 비추다",
+      "date": null,
+      "url": "https://www.kyobit.com/news/articleView.html?idxno=4800",
+      "official": false,
+      "accessed": "2027-01-03"
+    },
+    {
+      "id": "kyobit-2027-grades",
+      "title": "2027 고입 내신, 중1부터 보나…일반고·과학고·자사고 반영 학기 제각각",
+      "publisher": "교육을 비추다",
+      "date": null,
+      "url": "https://www.kyobit.com/news/articleView.html?idxno=6635",
+      "official": false,
+      "accessed": "2027-01-03"
+    },
+    {
+      "id": "goe-2027-plan",
+      "title": "2027학년도 경기도 고등학교 입학전형 기본계획",
+      "publisher": "경기도교육청",
+      "date": "2026-03",
+      "url": "https://www.goe.go.kr/resource/goe/na/bbs_2430/2026/03/e88abfe2-8daa-494e-9cb8-a2d030225b45.pdf",
+      "official": true,
+      "accessed": "2027-01-03"
+    },
+    {
+      "id": "mt-2027-goe",
+      "title": "\"중1 성적도 고입 반영\"…경기도교육청 2027학년도 입학전형 발표",
+      "publisher": "머니투데이",
+      "date": "2026-03-30",
+      "url": "https://www.mt.co.kr/policy/2026/03/30/2026033017043835256",
+      "official": false,
+      "accessed": "2027-01-03"
+    },
+    {
+      "id": "news1-2032-reform",
+      "title": "[대입 대전환]① 30년 넘은 수능 기로…3월 대입 개편 윤곽",
+      "publisher": "뉴스1",
+      "date": null,
+      "url": "https://www.news1.kr/society/education/6404328",
+      "official": false,
+      "accessed": "2027-01-03"
+    },
+    {
+      "id": "etoday-ne-plan-draft",
+      "title": "서·논술형 평가 늘리고 대학 구조개혁⋯대입 개편은 추가 숙의 [종합]",
+      "publisher": "이투데이",
+      "date": null,
+      "url": "https://www.etoday.co.kr/news/view/2665905",
+      "official": false,
+      "accessed": "2027-01-03"
+    },
+    {
+      "id": "eduplus-2027-jasa",
+      "title": "자사고 인기 하락세…전국 32개교 경쟁률 1.09대 1, 역대 최저 (종로학원 분석)",
+      "publisher": "에듀플러스",
+      "date": "2026-12-21",
+      "url": "https://www.eduplusnews.com/news/articleView.html?idxno=20965",
+      "official": false,
+      "accessed": "2027-01-03"
+    },
+    {
+      "id": "veritas-2027-special",
+      "title": "2027후기 5개유형 특목자사 경쟁률 ‘모두 하락’",
+      "publisher": "베리타스알파",
+      "date": null,
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=644313",
+      "official": false,
+      "accessed": "2027-01-03"
     }
   ]
 }
